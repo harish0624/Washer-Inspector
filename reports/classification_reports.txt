@@ -1,0 +1,119 @@
+==== MobileNetV2 | val ====
+               precision    recall  f1-score   support
+
+       cutout       1.00      1.00      1.00        19
+   damagedent       0.00      0.00      0.00        19
+         dent       1.00      1.00      1.00        19
+         dull       0.00      0.00      0.00        19
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00        19
+non_defective       0.62      0.98      0.76        57
+
+     accuracy                           0.66       171
+    macro avg       0.52      0.57      0.54       171
+ weighted avg       0.54      0.66      0.59       171
+
+==== ResNet50 | val ====
+               precision    recall  f1-score   support
+
+       cutout       1.00      0.95      0.97        19
+   damagedent       0.00      0.00      0.00        19
+         dent       1.00      1.00      1.00        19
+         dull       0.00      0.00      0.00        19
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00        19
+non_defective       0.58      1.00      0.73        57
+
+     accuracy                           0.66       171
+    macro avg       0.51      0.56      0.53       171
+ weighted avg       0.53      0.66      0.57       171
+
+==== EfficientNetB0 | val ====
+               precision    recall  f1-score   support
+
+       cutout       1.00      1.00      1.00        19
+   damagedent       0.00      0.00      0.00        19
+         dent       1.00      1.00      1.00        19
+         dull       0.00      0.00      0.00        19
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00        19
+non_defective       0.50      1.00      0.67        57
+
+     accuracy                           0.67       171
+    macro avg       0.50      0.57      0.52       171
+ weighted avg       0.50      0.67      0.56       171
+
+==== Ensemble | val ====
+               precision    recall  f1-score   support
+
+       cutout       1.00      1.00      1.00        19
+   damagedent       0.00      0.00      0.00        19
+         dent       1.00      1.00      1.00        19
+         dull       0.00      0.00      0.00        19
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00        19
+non_defective       0.56      1.00      0.72        57
+
+     accuracy                           0.67       171
+    macro avg       0.51      0.57      0.53       171
+ weighted avg       0.52      0.67      0.57       171
+
+==== MobileNetV2 | test ====
+               precision    recall  f1-score   support
+
+       cutout       0.00      0.00      0.00         0
+   damagedent       0.95      0.95      0.95        19
+         dent       1.00      1.00      1.00        55
+         dull       0.00      0.00      0.00         0
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00         0
+non_defective       0.97      0.68      0.80        57
+
+     accuracy                           0.87       150
+    macro avg       0.56      0.52      0.54       150
+ weighted avg       0.98      0.87      0.92       150
+
+==== ResNet50 | test ====
+               precision    recall  f1-score   support
+
+       cutout       0.00      0.00      0.00         0
+   damagedent       0.60      0.63      0.62        19
+         dent       1.00      1.00      1.00        55
+         dull       0.00      0.00      0.00         0
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00         0
+non_defective       0.88      0.86      0.87        57
+
+     accuracy                           0.90       150
+    macro avg       0.50      0.50      0.50       150
+ weighted avg       0.90      0.90      0.90       150
+
+==== EfficientNetB0 | test ====
+               precision    recall  f1-score   support
+
+       cutout       0.00      0.00      0.00         0
+   damagedent       0.86      0.32      0.46        19
+         dent       1.00      1.00      1.00        55
+         dull       0.00      0.00      0.00         0
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00         0
+non_defective       0.79      0.88      0.83        57
+
+     accuracy                           0.87       150
+    macro avg       0.52      0.46      0.47       150
+ weighted avg       0.90      0.87      0.87       150
+
+==== Ensemble | test ====
+               precision    recall  f1-score   support
+
+       cutout       0.00      0.00      0.00         0
+   damagedent       0.93      0.74      0.82        19
+         dent       1.00      1.00      1.00        55
+         dull       0.00      0.00      0.00         0
+  dull_cutout       1.00      1.00      1.00        19
+ gas_cutbulge       0.00      0.00      0.00         0
+non_defective       0.91      0.84      0.87        57
+
+     accuracy                           0.91       150
+    macro avg       0.55      0.51      0.53       150
+ weighted avg       0.96      0.91      0.93       150

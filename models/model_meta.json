@@ -1,0 +1,13 @@
+{
+  "best": "mobilenet",
+  "order": [
+    "mobilenet",
+    "resnet50",
+    "efficientnet"
+  ],
+  "val_macro_f1": {
+    "mobilenet": 0.537,
+    "resnet50": 0.529,
+    "efficientnet": 0.524
+  }
+}

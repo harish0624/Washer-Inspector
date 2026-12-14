@@ -1,0 +1,15 @@
+# --- run the GUI / predict (inference only) ---
+onnxruntime
+opencv-python
+numpy
+pillow
+# --- training ---
+torch
+torchvision
+timm
+ultralytics
+onnx
+scikit-learn
+pandas
+tabulate
+matplotlib

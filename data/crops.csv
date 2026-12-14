@@ -1,0 +1,776 @@
+image_id,crop_path,split,class_name,condition,source_image,det_ok,det_conf
+cut_out_front__original_0,crops/val/cut_out_front__original_0.jpg,val,cutout,original,defective/cutout/Cut_out front.jpg.jpeg,1,0.93
+cut_out_front__lab_0,crops/val/cut_out_front__lab_0.jpg,val,cutout,lab,defective/cutout/Cut_out front.jpg.jpeg,1,0.928
+cut_out_front__lab_1,crops/val/cut_out_front__lab_1.jpg,val,cutout,lab,defective/cutout/Cut_out front.jpg.jpeg,1,0.934
+cut_out_front__clean_0,crops/val/cut_out_front__clean_0.jpg,val,cutout,clean,defective/cutout/Cut_out front.jpg.jpeg,1,0.928
+cut_out_front__clean_1,crops/val/cut_out_front__clean_1.jpg,val,cutout,clean,defective/cutout/Cut_out front.jpg.jpeg,1,0.917
+cut_out_front__harsh_0,crops/val/cut_out_front__harsh_0.jpg,val,cutout,harsh,defective/cutout/Cut_out front.jpg.jpeg,1,0.92
+cut_out_front__harsh_1,crops/val/cut_out_front__harsh_1.jpg,val,cutout,harsh,defective/cutout/Cut_out front.jpg.jpeg,1,0.925
+cut_out_front__angle_0,crops/val/cut_out_front__angle_0.jpg,val,cutout,angle,defective/cutout/Cut_out front.jpg.jpeg,1,0.919
+cut_out_front__angle_1,crops/val/cut_out_front__angle_1.jpg,val,cutout,angle,defective/cutout/Cut_out front.jpg.jpeg,1,0.913
+cut_out_front__glare_0,crops/val/cut_out_front__glare_0.jpg,val,cutout,glare,defective/cutout/Cut_out front.jpg.jpeg,1,0.927
+cut_out_front__glare_1,crops/val/cut_out_front__glare_1.jpg,val,cutout,glare,defective/cutout/Cut_out front.jpg.jpeg,1,0.916
+cut_out_front__dim_0,crops/val/cut_out_front__dim_0.jpg,val,cutout,dim,defective/cutout/Cut_out front.jpg.jpeg,1,0.919
+cut_out_front__dim_1,crops/val/cut_out_front__dim_1.jpg,val,cutout,dim,defective/cutout/Cut_out front.jpg.jpeg,1,0.928
+cut_out_front__angle_glare_0,crops/val/cut_out_front__angle_glare_0.jpg,val,cutout,angle+glare,defective/cutout/Cut_out front.jpg.jpeg,1,0.906
+cut_out_front__angle_glare_1,crops/val/cut_out_front__angle_glare_1.jpg,val,cutout,angle+glare,defective/cutout/Cut_out front.jpg.jpeg,1,0.889
+cut_out_front__angle_dim_0,crops/val/cut_out_front__angle_dim_0.jpg,val,cutout,angle+dim,defective/cutout/Cut_out front.jpg.jpeg,1,0.932
+cut_out_front__angle_dim_1,crops/val/cut_out_front__angle_dim_1.jpg,val,cutout,angle+dim,defective/cutout/Cut_out front.jpg.jpeg,1,0.874
+cut_out_front__angle_harsh_0,crops/val/cut_out_front__angle_harsh_0.jpg,val,cutout,angle+harsh,defective/cutout/Cut_out front.jpg.jpeg,1,0.913
+cut_out_front__angle_harsh_1,crops/val/cut_out_front__angle_harsh_1.jpg,val,cutout,angle+harsh,defective/cutout/Cut_out front.jpg.jpeg,1,0.893
+cutout_back__original_0,crops/train/cutout_back__original_0.jpg,train,cutout,original,defective/cutout/cutout back.jpg.jpeg,1,0.91
+cutout_back__lab_0,crops/train/cutout_back__lab_0.jpg,train,cutout,lab,defective/cutout/cutout back.jpg.jpeg,1,0.912
+cutout_back__lab_1,crops/train/cutout_back__lab_1.jpg,train,cutout,lab,defective/cutout/cutout back.jpg.jpeg,1,0.913
+cutout_back__clean_0,crops/train/cutout_back__clean_0.jpg,train,cutout,clean,defective/cutout/cutout back.jpg.jpeg,1,0.898
+cutout_back__clean_1,crops/train/cutout_back__clean_1.jpg,train,cutout,clean,defective/cutout/cutout back.jpg.jpeg,1,0.896
+cutout_back__harsh_0,crops/train/cutout_back__harsh_0.jpg,train,cutout,harsh,defective/cutout/cutout back.jpg.jpeg,1,0.913
+cutout_back__harsh_1,crops/train/cutout_back__harsh_1.jpg,train,cutout,harsh,defective/cutout/cutout back.jpg.jpeg,1,0.905
+cutout_back__angle_0,crops/train/cutout_back__angle_0.jpg,train,cutout,angle,defective/cutout/cutout back.jpg.jpeg,1,0.924
+cutout_back__angle_1,crops/train/cutout_back__angle_1.jpg,train,cutout,angle,defective/cutout/cutout back.jpg.jpeg,1,0.921
+cutout_back__glare_0,crops/train/cutout_back__glare_0.jpg,train,cutout,glare,defective/cutout/cutout back.jpg.jpeg,1,0.909
+cutout_back__glare_1,crops/train/cutout_back__glare_1.jpg,train,cutout,glare,defective/cutout/cutout back.jpg.jpeg,1,0.906
+cutout_back__dim_0,crops/train/cutout_back__dim_0.jpg,train,cutout,dim,defective/cutout/cutout back.jpg.jpeg,1,0.89
+cutout_back__dim_1,crops/train/cutout_back__dim_1.jpg,train,cutout,dim,defective/cutout/cutout back.jpg.jpeg,1,0.9
+cutout_back__angle_glare_0,crops/train/cutout_back__angle_glare_0.jpg,train,cutout,angle+glare,defective/cutout/cutout back.jpg.jpeg,1,0.907
+cutout_back__angle_glare_1,crops/train/cutout_back__angle_glare_1.jpg,train,cutout,angle+glare,defective/cutout/cutout back.jpg.jpeg,1,0.912
+cutout_back__angle_dim_0,crops/train/cutout_back__angle_dim_0.jpg,train,cutout,angle+dim,defective/cutout/cutout back.jpg.jpeg,1,0.921
+cutout_back__angle_dim_1,crops/train/cutout_back__angle_dim_1.jpg,train,cutout,angle+dim,defective/cutout/cutout back.jpg.jpeg,1,0.921
+cutout_back__angle_harsh_0,crops/train/cutout_back__angle_harsh_0.jpg,train,cutout,angle+harsh,defective/cutout/cutout back.jpg.jpeg,1,0.938
+cutout_back__angle_harsh_1,crops/train/cutout_back__angle_harsh_1.jpg,train,cutout,angle+harsh,defective/cutout/cutout back.jpg.jpeg,1,0.923
+damage_dent_back__original_0,crops/test/damage_dent_back__original_0.jpg,test,damagedent,original,defective/damagedent/damage dent back.jpg.jpeg,1,0.944
+damage_dent_back__lab_0,crops/test/damage_dent_back__lab_0.jpg,test,damagedent,lab,defective/damagedent/damage dent back.jpg.jpeg,1,0.944
+damage_dent_back__lab_1,crops/test/damage_dent_back__lab_1.jpg,test,damagedent,lab,defective/damagedent/damage dent back.jpg.jpeg,1,0.944
+damage_dent_back__clean_0,crops/test/damage_dent_back__clean_0.jpg,test,damagedent,clean,defective/damagedent/damage dent back.jpg.jpeg,1,0.942
+damage_dent_back__clean_1,crops/test/damage_dent_back__clean_1.jpg,test,damagedent,clean,defective/damagedent/damage dent back.jpg.jpeg,1,0.942
+damage_dent_back__harsh_0,crops/test/damage_dent_back__harsh_0.jpg,test,damagedent,harsh,defective/damagedent/damage dent back.jpg.jpeg,1,0.945
+damage_dent_back__harsh_1,crops/test/damage_dent_back__harsh_1.jpg,test,damagedent,harsh,defective/damagedent/damage dent back.jpg.jpeg,1,0.946
+damage_dent_back__angle_0,crops/test/damage_dent_back__angle_0.jpg,test,damagedent,angle,defective/damagedent/damage dent back.jpg.jpeg,1,0.913
+damage_dent_back__angle_1,crops/test/damage_dent_back__angle_1.jpg,test,damagedent,angle,defective/damagedent/damage dent back.jpg.jpeg,1,0.933
+damage_dent_back__glare_0,crops/test/damage_dent_back__glare_0.jpg,test,damagedent,glare,defective/damagedent/damage dent back.jpg.jpeg,1,0.933
+damage_dent_back__glare_1,crops/test/damage_dent_back__glare_1.jpg,test,damagedent,glare,defective/damagedent/damage dent back.jpg.jpeg,1,0.941
+damage_dent_back__dim_0,crops/test/damage_dent_back__dim_0.jpg,test,damagedent,dim,defective/damagedent/damage dent back.jpg.jpeg,1,0.943
+damage_dent_back__dim_1,crops/test/damage_dent_back__dim_1.jpg,test,damagedent,dim,defective/damagedent/damage dent back.jpg.jpeg,1,0.942
+damage_dent_back__angle_glare_0,crops/test/damage_dent_back__angle_glare_0.jpg,test,damagedent,angle+glare,defective/damagedent/damage dent back.jpg.jpeg,1,0.879
+damage_dent_back__angle_glare_1,crops/test/damage_dent_back__angle_glare_1.jpg,test,damagedent,angle+glare,defective/damagedent/damage dent back.jpg.jpeg,1,0.929
+damage_dent_back__angle_dim_0,crops/test/damage_dent_back__angle_dim_0.jpg,test,damagedent,angle+dim,defective/damagedent/damage dent back.jpg.jpeg,1,0.933
+damage_dent_back__angle_dim_1,crops/test/damage_dent_back__angle_dim_1.jpg,test,damagedent,angle+dim,defective/damagedent/damage dent back.jpg.jpeg,1,0.927
+damage_dent_back__angle_harsh_0,crops/test/damage_dent_back__angle_harsh_0.jpg,test,damagedent,angle+harsh,defective/damagedent/damage dent back.jpg.jpeg,1,0.941
+damage_dent_back__angle_harsh_1,crops/test/damage_dent_back__angle_harsh_1.jpg,test,damagedent,angle+harsh,defective/damagedent/damage dent back.jpg.jpeg,1,0.903
+damage_dent_back_1__original_0,crops/train/damage_dent_back_1__original_0.jpg,train,damagedent,original,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.925
+damage_dent_back_1__lab_0,crops/train/damage_dent_back_1__lab_0.jpg,train,damagedent,lab,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.927
+damage_dent_back_1__lab_1,crops/train/damage_dent_back_1__lab_1.jpg,train,damagedent,lab,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.926
+damage_dent_back_1__clean_0,crops/train/damage_dent_back_1__clean_0.jpg,train,damagedent,clean,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.914
+damage_dent_back_1__clean_1,crops/train/damage_dent_back_1__clean_1.jpg,train,damagedent,clean,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.916
+damage_dent_back_1__harsh_0,crops/train/damage_dent_back_1__harsh_0.jpg,train,damagedent,harsh,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.929
+damage_dent_back_1__harsh_1,crops/train/damage_dent_back_1__harsh_1.jpg,train,damagedent,harsh,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.929
+damage_dent_back_1__angle_0,crops/train/damage_dent_back_1__angle_0.jpg,train,damagedent,angle,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.926
+damage_dent_back_1__angle_1,crops/train/damage_dent_back_1__angle_1.jpg,train,damagedent,angle,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.938
+damage_dent_back_1__glare_0,crops/train/damage_dent_back_1__glare_0.jpg,train,damagedent,glare,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.918
+damage_dent_back_1__glare_1,crops/train/damage_dent_back_1__glare_1.jpg,train,damagedent,glare,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.921
+damage_dent_back_1__dim_0,crops/train/damage_dent_back_1__dim_0.jpg,train,damagedent,dim,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.917
+damage_dent_back_1__dim_1,crops/train/damage_dent_back_1__dim_1.jpg,train,damagedent,dim,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.923
+damage_dent_back_1__angle_glare_0,crops/train/damage_dent_back_1__angle_glare_0.jpg,train,damagedent,angle+glare,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.857
+damage_dent_back_1__angle_glare_1,crops/train/damage_dent_back_1__angle_glare_1.jpg,train,damagedent,angle+glare,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.877
+damage_dent_back_1__angle_dim_0,crops/train/damage_dent_back_1__angle_dim_0.jpg,train,damagedent,angle+dim,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.956
+damage_dent_back_1__angle_dim_1,crops/train/damage_dent_back_1__angle_dim_1.jpg,train,damagedent,angle+dim,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.942
+damage_dent_back_1__angle_harsh_0,crops/train/damage_dent_back_1__angle_harsh_0.jpg,train,damagedent,angle+harsh,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.966
+damage_dent_back_1__angle_harsh_1,crops/train/damage_dent_back_1__angle_harsh_1.jpg,train,damagedent,angle+harsh,defective/damagedent/damage dent back_1.jpg.jpeg,1,0.949
+damage_dent_front__original_0,crops/val/damage_dent_front__original_0.jpg,val,damagedent,original,defective/damagedent/damage dent front.jpg.jpeg,1,0.949
+damage_dent_front__lab_0,crops/val/damage_dent_front__lab_0.jpg,val,damagedent,lab,defective/damagedent/damage dent front.jpg.jpeg,1,0.951
+damage_dent_front__lab_1,crops/val/damage_dent_front__lab_1.jpg,val,damagedent,lab,defective/damagedent/damage dent front.jpg.jpeg,1,0.95
+damage_dent_front__clean_0,crops/val/damage_dent_front__clean_0.jpg,val,damagedent,clean,defective/damagedent/damage dent front.jpg.jpeg,1,0.948
+damage_dent_front__clean_1,crops/val/damage_dent_front__clean_1.jpg,val,damagedent,clean,defective/damagedent/damage dent front.jpg.jpeg,1,0.95
+damage_dent_front__harsh_0,crops/val/damage_dent_front__harsh_0.jpg,val,damagedent,harsh,defective/damagedent/damage dent front.jpg.jpeg,1,0.957
+damage_dent_front__harsh_1,crops/val/damage_dent_front__harsh_1.jpg,val,damagedent,harsh,defective/damagedent/damage dent front.jpg.jpeg,1,0.936
+damage_dent_front__angle_0,crops/val/damage_dent_front__angle_0.jpg,val,damagedent,angle,defective/damagedent/damage dent front.jpg.jpeg,1,0.934
+damage_dent_front__angle_1,crops/val/damage_dent_front__angle_1.jpg,val,damagedent,angle,defective/damagedent/damage dent front.jpg.jpeg,1,0.925
+damage_dent_front__glare_0,crops/val/damage_dent_front__glare_0.jpg,val,damagedent,glare,defective/damagedent/damage dent front.jpg.jpeg,1,0.944
+damage_dent_front__glare_1,crops/val/damage_dent_front__glare_1.jpg,val,damagedent,glare,defective/damagedent/damage dent front.jpg.jpeg,1,0.946
+damage_dent_front__dim_0,crops/val/damage_dent_front__dim_0.jpg,val,damagedent,dim,defective/damagedent/damage dent front.jpg.jpeg,1,0.946
+damage_dent_front__dim_1,crops/val/damage_dent_front__dim_1.jpg,val,damagedent,dim,defective/damagedent/damage dent front.jpg.jpeg,1,0.951
+damage_dent_front__angle_glare_0,crops/val/damage_dent_front__angle_glare_0.jpg,val,damagedent,angle+glare,defective/damagedent/damage dent front.jpg.jpeg,1,0.946
+damage_dent_front__angle_glare_1,crops/val/damage_dent_front__angle_glare_1.jpg,val,damagedent,angle+glare,defective/damagedent/damage dent front.jpg.jpeg,1,0.949
+damage_dent_front__angle_dim_0,crops/val/damage_dent_front__angle_dim_0.jpg,val,damagedent,angle+dim,defective/damagedent/damage dent front.jpg.jpeg,1,0.933
+damage_dent_front__angle_dim_1,crops/val/damage_dent_front__angle_dim_1.jpg,val,damagedent,angle+dim,defective/damagedent/damage dent front.jpg.jpeg,1,0.933
+damage_dent_front__angle_harsh_0,crops/val/damage_dent_front__angle_harsh_0.jpg,val,damagedent,angle+harsh,defective/damagedent/damage dent front.jpg.jpeg,1,0.938
+damage_dent_front__angle_harsh_1,crops/val/damage_dent_front__angle_harsh_1.jpg,val,damagedent,angle+harsh,defective/damagedent/damage dent front.jpg.jpeg,1,0.962
+damage_dent_front_1__original_0,crops/train/damage_dent_front_1__original_0.jpg,train,damagedent,original,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.934
+damage_dent_front_1__lab_0,crops/train/damage_dent_front_1__lab_0.jpg,train,damagedent,lab,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.932
+damage_dent_front_1__lab_1,crops/train/damage_dent_front_1__lab_1.jpg,train,damagedent,lab,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.933
+damage_dent_front_1__clean_0,crops/train/damage_dent_front_1__clean_0.jpg,train,damagedent,clean,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.928
+damage_dent_front_1__clean_1,crops/train/damage_dent_front_1__clean_1.jpg,train,damagedent,clean,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.924
+damage_dent_front_1__harsh_0,crops/train/damage_dent_front_1__harsh_0.jpg,train,damagedent,harsh,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.929
+damage_dent_front_1__harsh_1,crops/train/damage_dent_front_1__harsh_1.jpg,train,damagedent,harsh,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.93
+damage_dent_front_1__angle_0,crops/train/damage_dent_front_1__angle_0.jpg,train,damagedent,angle,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.933
+damage_dent_front_1__angle_1,crops/train/damage_dent_front_1__angle_1.jpg,train,damagedent,angle,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.938
+damage_dent_front_1__glare_0,crops/train/damage_dent_front_1__glare_0.jpg,train,damagedent,glare,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.934
+damage_dent_front_1__glare_1,crops/train/damage_dent_front_1__glare_1.jpg,train,damagedent,glare,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.923
+damage_dent_front_1__dim_0,crops/train/damage_dent_front_1__dim_0.jpg,train,damagedent,dim,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.934
+damage_dent_front_1__dim_1,crops/train/damage_dent_front_1__dim_1.jpg,train,damagedent,dim,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.932
+damage_dent_front_1__angle_glare_0,crops/train/damage_dent_front_1__angle_glare_0.jpg,train,damagedent,angle+glare,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.921
+damage_dent_front_1__angle_glare_1,crops/train/damage_dent_front_1__angle_glare_1.jpg,train,damagedent,angle+glare,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.931
+damage_dent_front_1__angle_dim_0,crops/train/damage_dent_front_1__angle_dim_0.jpg,train,damagedent,angle+dim,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.943
+damage_dent_front_1__angle_dim_1,crops/train/damage_dent_front_1__angle_dim_1.jpg,train,damagedent,angle+dim,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.936
+damage_dent_front_1__angle_harsh_0,crops/train/damage_dent_front_1__angle_harsh_0.jpg,train,damagedent,angle+harsh,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.936
+damage_dent_front_1__angle_harsh_1,crops/train/damage_dent_front_1__angle_harsh_1.jpg,train,damagedent,angle+harsh,defective/damagedent/damage dent front_1.jpg.jpeg,1,0.956
+dent_back__original_0,crops/train/dent_back__original_0.jpg,train,dent,original,defective/dent/dent back.jpg.jpeg,1,0.93
+dent_back__lab_0,crops/train/dent_back__lab_0.jpg,train,dent,lab,defective/dent/dent back.jpg.jpeg,1,0.927
+dent_back__lab_1,crops/train/dent_back__lab_1.jpg,train,dent,lab,defective/dent/dent back.jpg.jpeg,1,0.926
+dent_back__clean_0,crops/train/dent_back__clean_0.jpg,train,dent,clean,defective/dent/dent back.jpg.jpeg,1,0.91
+dent_back__clean_1,crops/train/dent_back__clean_1.jpg,train,dent,clean,defective/dent/dent back.jpg.jpeg,1,0.909
+dent_back__harsh_0,crops/train/dent_back__harsh_0.jpg,train,dent,harsh,defective/dent/dent back.jpg.jpeg,1,0.918
+dent_back__harsh_1,crops/train/dent_back__harsh_1.jpg,train,dent,harsh,defective/dent/dent back.jpg.jpeg,1,0.902
+dent_back__angle_0,crops/train/dent_back__angle_0.jpg,train,dent,angle,defective/dent/dent back.jpg.jpeg,1,0.934
+dent_back__angle_1,crops/train/dent_back__angle_1.jpg,train,dent,angle,defective/dent/dent back.jpg.jpeg,1,0.943
+dent_back__glare_0,crops/train/dent_back__glare_0.jpg,train,dent,glare,defective/dent/dent back.jpg.jpeg,1,0.932
+dent_back__glare_1,crops/train/dent_back__glare_1.jpg,train,dent,glare,defective/dent/dent back.jpg.jpeg,1,0.934
+dent_back__dim_0,crops/train/dent_back__dim_0.jpg,train,dent,dim,defective/dent/dent back.jpg.jpeg,1,0.932
+dent_back__dim_1,crops/train/dent_back__dim_1.jpg,train,dent,dim,defective/dent/dent back.jpg.jpeg,1,0.936
+dent_back__angle_glare_0,crops/train/dent_back__angle_glare_0.jpg,train,dent,angle+glare,defective/dent/dent back.jpg.jpeg,1,0.939
+dent_back__angle_glare_1,crops/train/dent_back__angle_glare_1.jpg,train,dent,angle+glare,defective/dent/dent back.jpg.jpeg,1,0.836
+dent_back__angle_dim_0,crops/train/dent_back__angle_dim_0.jpg,train,dent,angle+dim,defective/dent/dent back.jpg.jpeg,1,0.863
+dent_back__angle_dim_1,crops/train/dent_back__angle_dim_1.jpg,train,dent,angle+dim,defective/dent/dent back.jpg.jpeg,1,0.914
+dent_back__angle_harsh_0,crops/train/dent_back__angle_harsh_0.jpg,train,dent,angle+harsh,defective/dent/dent back.jpg.jpeg,1,0.886
+dent_back__angle_harsh_1,crops/train/dent_back__angle_harsh_1.jpg,train,dent,angle+harsh,defective/dent/dent back.jpg.jpeg,1,0.841
+dent_front__original_0,crops/val/dent_front__original_0.jpg,val,dent,original,defective/dent/dent front.jpg.jpeg,1,0.837
+dent_front__lab_0,crops/val/dent_front__lab_0.jpg,val,dent,lab,defective/dent/dent front.jpg.jpeg,1,0.825
+dent_front__lab_1,crops/val/dent_front__lab_1.jpg,val,dent,lab,defective/dent/dent front.jpg.jpeg,1,0.831
+dent_front__clean_0,crops/val/dent_front__clean_0.jpg,val,dent,clean,defective/dent/dent front.jpg.jpeg,1,0.818
+dent_front__clean_1,crops/val/dent_front__clean_1.jpg,val,dent,clean,defective/dent/dent front.jpg.jpeg,1,0.824
+dent_front__harsh_0,crops/val/dent_front__harsh_0.jpg,val,dent,harsh,defective/dent/dent front.jpg.jpeg,1,0.8
+dent_front__harsh_1,crops/val/dent_front__harsh_1.jpg,val,dent,harsh,defective/dent/dent front.jpg.jpeg,1,0.794
+dent_front__angle_0,crops/val/dent_front__angle_0.jpg,val,dent,angle,defective/dent/dent front.jpg.jpeg,1,0.869
+dent_front__angle_1,crops/val/dent_front__angle_1.jpg,val,dent,angle,defective/dent/dent front.jpg.jpeg,1,0.797
+dent_front__glare_0,crops/val/dent_front__glare_0.jpg,val,dent,glare,defective/dent/dent front.jpg.jpeg,1,0.852
+dent_front__glare_1,crops/val/dent_front__glare_1.jpg,val,dent,glare,defective/dent/dent front.jpg.jpeg,1,0.857
+dent_front__dim_0,crops/val/dent_front__dim_0.jpg,val,dent,dim,defective/dent/dent front.jpg.jpeg,1,0.806
+dent_front__dim_1,crops/val/dent_front__dim_1.jpg,val,dent,dim,defective/dent/dent front.jpg.jpeg,1,0.813
+dent_front__angle_glare_0,crops/val/dent_front__angle_glare_0.jpg,val,dent,angle+glare,defective/dent/dent front.jpg.jpeg,1,0.901
+dent_front__angle_glare_1,crops/val/dent_front__angle_glare_1.jpg,val,dent,angle+glare,defective/dent/dent front.jpg.jpeg,1,0.913
+dent_front__angle_dim_0,crops/val/dent_front__angle_dim_0.jpg,val,dent,angle+dim,defective/dent/dent front.jpg.jpeg,1,0.927
+dent_front__angle_dim_1,crops/val/dent_front__angle_dim_1.jpg,val,dent,angle+dim,defective/dent/dent front.jpg.jpeg,1,0.872
+dent_front__angle_harsh_0,crops/val/dent_front__angle_harsh_0.jpg,val,dent,angle+harsh,defective/dent/dent front.jpg.jpeg,1,0.692
+dent_front__angle_harsh_1,crops/val/dent_front__angle_harsh_1.jpg,val,dent,angle+harsh,defective/dent/dent front.jpg.jpeg,1,0.669
+dull_cutout_back__original_0,crops/train/dull_cutout_back__original_0.jpg,train,dull_cutout,original,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.938
+dull_cutout_back__lab_0,crops/train/dull_cutout_back__lab_0.jpg,train,dull_cutout,lab,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.935
+dull_cutout_back__lab_1,crops/train/dull_cutout_back__lab_1.jpg,train,dull_cutout,lab,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.937
+dull_cutout_back__clean_0,crops/train/dull_cutout_back__clean_0.jpg,train,dull_cutout,clean,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.93
+dull_cutout_back__clean_1,crops/train/dull_cutout_back__clean_1.jpg,train,dull_cutout,clean,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.924
+dull_cutout_back__harsh_0,crops/train/dull_cutout_back__harsh_0.jpg,train,dull_cutout,harsh,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.934
+dull_cutout_back__harsh_1,crops/train/dull_cutout_back__harsh_1.jpg,train,dull_cutout,harsh,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.935
+dull_cutout_back__angle_0,crops/train/dull_cutout_back__angle_0.jpg,train,dull_cutout,angle,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.853
+dull_cutout_back__angle_1,crops/train/dull_cutout_back__angle_1.jpg,train,dull_cutout,angle,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.937
+dull_cutout_back__glare_0,crops/train/dull_cutout_back__glare_0.jpg,train,dull_cutout,glare,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.939
+dull_cutout_back__glare_1,crops/train/dull_cutout_back__glare_1.jpg,train,dull_cutout,glare,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.931
+dull_cutout_back__dim_0,crops/train/dull_cutout_back__dim_0.jpg,train,dull_cutout,dim,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.926
+dull_cutout_back__dim_1,crops/train/dull_cutout_back__dim_1.jpg,train,dull_cutout,dim,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.93
+dull_cutout_back__angle_glare_0,crops/train/dull_cutout_back__angle_glare_0.jpg,train,dull_cutout,angle+glare,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.938
+dull_cutout_back__angle_glare_1,crops/train/dull_cutout_back__angle_glare_1.jpg,train,dull_cutout,angle+glare,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.945
+dull_cutout_back__angle_dim_0,crops/train/dull_cutout_back__angle_dim_0.jpg,train,dull_cutout,angle+dim,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.936
+dull_cutout_back__angle_dim_1,crops/train/dull_cutout_back__angle_dim_1.jpg,train,dull_cutout,angle+dim,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.927
+dull_cutout_back__angle_harsh_0,crops/train/dull_cutout_back__angle_harsh_0.jpg,train,dull_cutout,angle+harsh,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.887
+dull_cutout_back__angle_harsh_1,crops/train/dull_cutout_back__angle_harsh_1.jpg,train,dull_cutout,angle+harsh,defective/dull cutout/dull cutout back.jpg.jpeg,1,0.924
+dull_cutout_back1__original_0,crops/val/dull_cutout_back1__original_0.jpg,val,dull_cutout,original,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.924
+dull_cutout_back1__lab_0,crops/val/dull_cutout_back1__lab_0.jpg,val,dull_cutout,lab,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.924
+dull_cutout_back1__lab_1,crops/val/dull_cutout_back1__lab_1.jpg,val,dull_cutout,lab,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.925
+dull_cutout_back1__clean_0,crops/val/dull_cutout_back1__clean_0.jpg,val,dull_cutout,clean,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.911
+dull_cutout_back1__clean_1,crops/val/dull_cutout_back1__clean_1.jpg,val,dull_cutout,clean,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.909
+dull_cutout_back1__harsh_0,crops/val/dull_cutout_back1__harsh_0.jpg,val,dull_cutout,harsh,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.907
+dull_cutout_back1__harsh_1,crops/val/dull_cutout_back1__harsh_1.jpg,val,dull_cutout,harsh,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.919
+dull_cutout_back1__angle_0,crops/val/dull_cutout_back1__angle_0.jpg,val,dull_cutout,angle,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.938
+dull_cutout_back1__angle_1,crops/val/dull_cutout_back1__angle_1.jpg,val,dull_cutout,angle,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.88
+dull_cutout_back1__glare_0,crops/val/dull_cutout_back1__glare_0.jpg,val,dull_cutout,glare,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.927
+dull_cutout_back1__glare_1,crops/val/dull_cutout_back1__glare_1.jpg,val,dull_cutout,glare,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.929
+dull_cutout_back1__dim_0,crops/val/dull_cutout_back1__dim_0.jpg,val,dull_cutout,dim,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.917
+dull_cutout_back1__dim_1,crops/val/dull_cutout_back1__dim_1.jpg,val,dull_cutout,dim,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.908
+dull_cutout_back1__angle_glare_0,crops/val/dull_cutout_back1__angle_glare_0.jpg,val,dull_cutout,angle+glare,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.932
+dull_cutout_back1__angle_glare_1,crops/val/dull_cutout_back1__angle_glare_1.jpg,val,dull_cutout,angle+glare,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.888
+dull_cutout_back1__angle_dim_0,crops/val/dull_cutout_back1__angle_dim_0.jpg,val,dull_cutout,angle+dim,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.924
+dull_cutout_back1__angle_dim_1,crops/val/dull_cutout_back1__angle_dim_1.jpg,val,dull_cutout,angle+dim,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.91
+dull_cutout_back1__angle_harsh_0,crops/val/dull_cutout_back1__angle_harsh_0.jpg,val,dull_cutout,angle+harsh,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.95
+dull_cutout_back1__angle_harsh_1,crops/val/dull_cutout_back1__angle_harsh_1.jpg,val,dull_cutout,angle+harsh,defective/dull cutout/dull cutout back1.jpg.jpeg,1,0.888
+dull_cutout_front__original_0,crops/train/dull_cutout_front__original_0.jpg,train,dull_cutout,original,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.893
+dull_cutout_front__lab_0,crops/train/dull_cutout_front__lab_0.jpg,train,dull_cutout,lab,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.895
+dull_cutout_front__lab_1,crops/train/dull_cutout_front__lab_1.jpg,train,dull_cutout,lab,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.893
+dull_cutout_front__clean_0,crops/train/dull_cutout_front__clean_0.jpg,train,dull_cutout,clean,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.872
+dull_cutout_front__clean_1,crops/train/dull_cutout_front__clean_1.jpg,train,dull_cutout,clean,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.873
+dull_cutout_front__harsh_0,crops/train/dull_cutout_front__harsh_0.jpg,train,dull_cutout,harsh,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.888
+dull_cutout_front__harsh_1,crops/train/dull_cutout_front__harsh_1.jpg,train,dull_cutout,harsh,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.895
+dull_cutout_front__angle_0,crops/train/dull_cutout_front__angle_0.jpg,train,dull_cutout,angle,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.903
+dull_cutout_front__angle_1,crops/train/dull_cutout_front__angle_1.jpg,train,dull_cutout,angle,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.93
+dull_cutout_front__glare_0,crops/train/dull_cutout_front__glare_0.jpg,train,dull_cutout,glare,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.89
+dull_cutout_front__glare_1,crops/train/dull_cutout_front__glare_1.jpg,train,dull_cutout,glare,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.896
+dull_cutout_front__dim_0,crops/train/dull_cutout_front__dim_0.jpg,train,dull_cutout,dim,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.895
+dull_cutout_front__dim_1,crops/train/dull_cutout_front__dim_1.jpg,train,dull_cutout,dim,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.874
+dull_cutout_front__angle_glare_0,crops/train/dull_cutout_front__angle_glare_0.jpg,train,dull_cutout,angle+glare,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.914
+dull_cutout_front__angle_glare_1,crops/train/dull_cutout_front__angle_glare_1.jpg,train,dull_cutout,angle+glare,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.936
+dull_cutout_front__angle_dim_0,crops/train/dull_cutout_front__angle_dim_0.jpg,train,dull_cutout,angle+dim,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.9
+dull_cutout_front__angle_dim_1,crops/train/dull_cutout_front__angle_dim_1.jpg,train,dull_cutout,angle+dim,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.892
+dull_cutout_front__angle_harsh_0,crops/train/dull_cutout_front__angle_harsh_0.jpg,train,dull_cutout,angle+harsh,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.937
+dull_cutout_front__angle_harsh_1,crops/train/dull_cutout_front__angle_harsh_1.jpg,train,dull_cutout,angle+harsh,defective/dull cutout/dull cutout front.jpg.jpeg,1,0.883
+dull_cutout_front1__original_0,crops/test/dull_cutout_front1__original_0.jpg,test,dull_cutout,original,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.933
+dull_cutout_front1__lab_0,crops/test/dull_cutout_front1__lab_0.jpg,test,dull_cutout,lab,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.935
+dull_cutout_front1__lab_1,crops/test/dull_cutout_front1__lab_1.jpg,test,dull_cutout,lab,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.934
+dull_cutout_front1__clean_0,crops/test/dull_cutout_front1__clean_0.jpg,test,dull_cutout,clean,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.933
+dull_cutout_front1__clean_1,crops/test/dull_cutout_front1__clean_1.jpg,test,dull_cutout,clean,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.933
+dull_cutout_front1__harsh_0,crops/test/dull_cutout_front1__harsh_0.jpg,test,dull_cutout,harsh,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.935
+dull_cutout_front1__harsh_1,crops/test/dull_cutout_front1__harsh_1.jpg,test,dull_cutout,harsh,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.937
+dull_cutout_front1__angle_0,crops/test/dull_cutout_front1__angle_0.jpg,test,dull_cutout,angle,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.901
+dull_cutout_front1__angle_1,crops/test/dull_cutout_front1__angle_1.jpg,test,dull_cutout,angle,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.929
+dull_cutout_front1__glare_0,crops/test/dull_cutout_front1__glare_0.jpg,test,dull_cutout,glare,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.928
+dull_cutout_front1__glare_1,crops/test/dull_cutout_front1__glare_1.jpg,test,dull_cutout,glare,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.955
+dull_cutout_front1__dim_0,crops/test/dull_cutout_front1__dim_0.jpg,test,dull_cutout,dim,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.939
+dull_cutout_front1__dim_1,crops/test/dull_cutout_front1__dim_1.jpg,test,dull_cutout,dim,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.925
+dull_cutout_front1__angle_glare_0,crops/test/dull_cutout_front1__angle_glare_0.jpg,test,dull_cutout,angle+glare,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.935
+dull_cutout_front1__angle_glare_1,crops/test/dull_cutout_front1__angle_glare_1.jpg,test,dull_cutout,angle+glare,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.916
+dull_cutout_front1__angle_dim_0,crops/test/dull_cutout_front1__angle_dim_0.jpg,test,dull_cutout,angle+dim,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.883
+dull_cutout_front1__angle_dim_1,crops/test/dull_cutout_front1__angle_dim_1.jpg,test,dull_cutout,angle+dim,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.935
+dull_cutout_front1__angle_harsh_0,crops/test/dull_cutout_front1__angle_harsh_0.jpg,test,dull_cutout,angle+harsh,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.944
+dull_cutout_front1__angle_harsh_1,crops/test/dull_cutout_front1__angle_harsh_1.jpg,test,dull_cutout,angle+harsh,defective/dull cutout/dull cutout front1.jpg.jpeg,1,0.94
+dull_back__original_0,crops/val/dull_back__original_0.jpg,val,dull,original,defective/dull/dull back.jpg.jpeg,1,0.934
+dull_back__lab_0,crops/val/dull_back__lab_0.jpg,val,dull,lab,defective/dull/dull back.jpg.jpeg,1,0.935
+dull_back__lab_1,crops/val/dull_back__lab_1.jpg,val,dull,lab,defective/dull/dull back.jpg.jpeg,1,0.935
+dull_back__clean_0,crops/val/dull_back__clean_0.jpg,val,dull,clean,defective/dull/dull back.jpg.jpeg,1,0.932
+dull_back__clean_1,crops/val/dull_back__clean_1.jpg,val,dull,clean,defective/dull/dull back.jpg.jpeg,1,0.93
+dull_back__harsh_0,crops/val/dull_back__harsh_0.jpg,val,dull,harsh,defective/dull/dull back.jpg.jpeg,1,0.932
+dull_back__harsh_1,crops/val/dull_back__harsh_1.jpg,val,dull,harsh,defective/dull/dull back.jpg.jpeg,1,0.93
+dull_back__angle_0,crops/val/dull_back__angle_0.jpg,val,dull,angle,defective/dull/dull back.jpg.jpeg,1,0.915
+dull_back__angle_1,crops/val/dull_back__angle_1.jpg,val,dull,angle,defective/dull/dull back.jpg.jpeg,1,0.917
+dull_back__glare_0,crops/val/dull_back__glare_0.jpg,val,dull,glare,defective/dull/dull back.jpg.jpeg,1,0.918
+dull_back__glare_1,crops/val/dull_back__glare_1.jpg,val,dull,glare,defective/dull/dull back.jpg.jpeg,1,0.915
+dull_back__dim_0,crops/val/dull_back__dim_0.jpg,val,dull,dim,defective/dull/dull back.jpg.jpeg,1,0.933
+dull_back__dim_1,crops/val/dull_back__dim_1.jpg,val,dull,dim,defective/dull/dull back.jpg.jpeg,1,0.931
+dull_back__angle_glare_0,crops/val/dull_back__angle_glare_0.jpg,val,dull,angle+glare,defective/dull/dull back.jpg.jpeg,1,0.944
+dull_back__angle_glare_1,crops/val/dull_back__angle_glare_1.jpg,val,dull,angle+glare,defective/dull/dull back.jpg.jpeg,1,0.939
+dull_back__angle_dim_0,crops/val/dull_back__angle_dim_0.jpg,val,dull,angle+dim,defective/dull/dull back.jpg.jpeg,1,0.932
+dull_back__angle_dim_1,crops/val/dull_back__angle_dim_1.jpg,val,dull,angle+dim,defective/dull/dull back.jpg.jpeg,1,0.898
+dull_back__angle_harsh_0,crops/val/dull_back__angle_harsh_0.jpg,val,dull,angle+harsh,defective/dull/dull back.jpg.jpeg,1,0.932
+dull_back__angle_harsh_1,crops/val/dull_back__angle_harsh_1.jpg,val,dull,angle+harsh,defective/dull/dull back.jpg.jpeg,1,0.923
+dull_front__original_0,crops/train/dull_front__original_0.jpg,train,dull,original,defective/dull/dull front.jpg.jpeg,1,0.93
+dull_front__lab_0,crops/train/dull_front__lab_0.jpg,train,dull,lab,defective/dull/dull front.jpg.jpeg,1,0.929
+dull_front__lab_1,crops/train/dull_front__lab_1.jpg,train,dull,lab,defective/dull/dull front.jpg.jpeg,1,0.93
+dull_front__clean_0,crops/train/dull_front__clean_0.jpg,train,dull,clean,defective/dull/dull front.jpg.jpeg,1,0.929
+dull_front__clean_1,crops/train/dull_front__clean_1.jpg,train,dull,clean,defective/dull/dull front.jpg.jpeg,1,0.929
+dull_front__harsh_0,crops/train/dull_front__harsh_0.jpg,train,dull,harsh,defective/dull/dull front.jpg.jpeg,1,0.935
+dull_front__harsh_1,crops/train/dull_front__harsh_1.jpg,train,dull,harsh,defective/dull/dull front.jpg.jpeg,1,0.936
+dull_front__angle_0,crops/train/dull_front__angle_0.jpg,train,dull,angle,defective/dull/dull front.jpg.jpeg,1,0.945
+dull_front__angle_1,crops/train/dull_front__angle_1.jpg,train,dull,angle,defective/dull/dull front.jpg.jpeg,1,0.949
+dull_front__glare_0,crops/train/dull_front__glare_0.jpg,train,dull,glare,defective/dull/dull front.jpg.jpeg,1,0.926
+dull_front__glare_1,crops/train/dull_front__glare_1.jpg,train,dull,glare,defective/dull/dull front.jpg.jpeg,1,0.92
+dull_front__dim_0,crops/train/dull_front__dim_0.jpg,train,dull,dim,defective/dull/dull front.jpg.jpeg,1,0.926
+dull_front__dim_1,crops/train/dull_front__dim_1.jpg,train,dull,dim,defective/dull/dull front.jpg.jpeg,1,0.931
+dull_front__angle_glare_0,crops/train/dull_front__angle_glare_0.jpg,train,dull,angle+glare,defective/dull/dull front.jpg.jpeg,1,0.928
+dull_front__angle_glare_1,crops/train/dull_front__angle_glare_1.jpg,train,dull,angle+glare,defective/dull/dull front.jpg.jpeg,1,0.918
+dull_front__angle_dim_0,crops/train/dull_front__angle_dim_0.jpg,train,dull,angle+dim,defective/dull/dull front.jpg.jpeg,1,0.923
+dull_front__angle_dim_1,crops/train/dull_front__angle_dim_1.jpg,train,dull,angle+dim,defective/dull/dull front.jpg.jpeg,1,0.932
+dull_front__angle_harsh_0,crops/train/dull_front__angle_harsh_0.jpg,train,dull,angle+harsh,defective/dull/dull front.jpg.jpeg,1,0.916
+dull_front__angle_harsh_1,crops/train/dull_front__angle_harsh_1.jpg,train,dull,angle+harsh,defective/dull/dull front.jpg.jpeg,1,0.885
+gascut_bulged_back__original_0,crops/train/gascut_bulged_back__original_0.jpg,train,gas_cutbulge,original,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.897
+gascut_bulged_back__lab_0,crops/train/gascut_bulged_back__lab_0.jpg,train,gas_cutbulge,lab,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.898
+gascut_bulged_back__lab_1,crops/train/gascut_bulged_back__lab_1.jpg,train,gas_cutbulge,lab,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.892
+gascut_bulged_back__clean_0,crops/train/gascut_bulged_back__clean_0.jpg,train,gas_cutbulge,clean,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.886
+gascut_bulged_back__clean_1,crops/train/gascut_bulged_back__clean_1.jpg,train,gas_cutbulge,clean,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.883
+gascut_bulged_back__harsh_0,crops/train/gascut_bulged_back__harsh_0.jpg,train,gas_cutbulge,harsh,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.885
+gascut_bulged_back__harsh_1,crops/train/gascut_bulged_back__harsh_1.jpg,train,gas_cutbulge,harsh,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.887
+gascut_bulged_back__angle_0,crops/train/gascut_bulged_back__angle_0.jpg,train,gas_cutbulge,angle,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.69
+gascut_bulged_back__angle_1,crops/train/gascut_bulged_back__angle_1.jpg,train,gas_cutbulge,angle,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.869
+gascut_bulged_back__glare_0,crops/train/gascut_bulged_back__glare_0.jpg,train,gas_cutbulge,glare,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.893
+gascut_bulged_back__glare_1,crops/train/gascut_bulged_back__glare_1.jpg,train,gas_cutbulge,glare,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.893
+gascut_bulged_back__dim_0,crops/train/gascut_bulged_back__dim_0.jpg,train,gas_cutbulge,dim,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.887
+gascut_bulged_back__dim_1,crops/train/gascut_bulged_back__dim_1.jpg,train,gas_cutbulge,dim,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.902
+gascut_bulged_back__angle_glare_0,crops/train/gascut_bulged_back__angle_glare_0.jpg,train,gas_cutbulge,angle+glare,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.918
+gascut_bulged_back__angle_glare_1,crops/train/gascut_bulged_back__angle_glare_1.jpg,train,gas_cutbulge,angle+glare,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.867
+gascut_bulged_back__angle_dim_0,crops/train/gascut_bulged_back__angle_dim_0.jpg,train,gas_cutbulge,angle+dim,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.908
+gascut_bulged_back__angle_dim_1,crops/train/gascut_bulged_back__angle_dim_1.jpg,train,gas_cutbulge,angle+dim,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.882
+gascut_bulged_back__angle_harsh_0,crops/train/gascut_bulged_back__angle_harsh_0.jpg,train,gas_cutbulge,angle+harsh,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.907
+gascut_bulged_back__angle_harsh_1,crops/train/gascut_bulged_back__angle_harsh_1.jpg,train,gas_cutbulge,angle+harsh,defective/gas cutbulge/gascut bulged back.jpg.jpeg,1,0.847
+gascutbulge__original_0,crops/val/gascutbulge__original_0.jpg,val,gas_cutbulge,original,defective/gas cutbulge/gascutbulge.jpeg,1,0.774
+gascutbulge__lab_0,crops/val/gascutbulge__lab_0.jpg,val,gas_cutbulge,lab,defective/gas cutbulge/gascutbulge.jpeg,1,0.769
+gascutbulge__lab_1,crops/val/gascutbulge__lab_1.jpg,val,gas_cutbulge,lab,defective/gas cutbulge/gascutbulge.jpeg,1,0.781
+gascutbulge__clean_0,crops/val/gascutbulge__clean_0.jpg,val,gas_cutbulge,clean,defective/gas cutbulge/gascutbulge.jpeg,1,0.783
+gascutbulge__clean_1,crops/val/gascutbulge__clean_1.jpg,val,gas_cutbulge,clean,defective/gas cutbulge/gascutbulge.jpeg,1,0.782
+gascutbulge__harsh_0,crops/val/gascutbulge__harsh_0.jpg,val,gas_cutbulge,harsh,defective/gas cutbulge/gascutbulge.jpeg,1,0.763
+gascutbulge__harsh_1,crops/val/gascutbulge__harsh_1.jpg,val,gas_cutbulge,harsh,defective/gas cutbulge/gascutbulge.jpeg,1,0.786
+gascutbulge__angle_0,crops/val/gascutbulge__angle_0.jpg,val,gas_cutbulge,angle,defective/gas cutbulge/gascutbulge.jpeg,1,0.783
+gascutbulge__angle_1,crops/val/gascutbulge__angle_1.jpg,val,gas_cutbulge,angle,defective/gas cutbulge/gascutbulge.jpeg,1,0.855
+gascutbulge__glare_0,crops/val/gascutbulge__glare_0.jpg,val,gas_cutbulge,glare,defective/gas cutbulge/gascutbulge.jpeg,1,0.773
+gascutbulge__glare_1,crops/val/gascutbulge__glare_1.jpg,val,gas_cutbulge,glare,defective/gas cutbulge/gascutbulge.jpeg,1,0.78
+gascutbulge__dim_0,crops/val/gascutbulge__dim_0.jpg,val,gas_cutbulge,dim,defective/gas cutbulge/gascutbulge.jpeg,1,0.77
+gascutbulge__dim_1,crops/val/gascutbulge__dim_1.jpg,val,gas_cutbulge,dim,defective/gas cutbulge/gascutbulge.jpeg,1,0.778
+gascutbulge__angle_glare_0,crops/val/gascutbulge__angle_glare_0.jpg,val,gas_cutbulge,angle+glare,defective/gas cutbulge/gascutbulge.jpeg,1,0.846
+gascutbulge__angle_glare_1,crops/val/gascutbulge__angle_glare_1.jpg,val,gas_cutbulge,angle+glare,defective/gas cutbulge/gascutbulge.jpeg,1,0.668
+gascutbulge__angle_dim_0,crops/val/gascutbulge__angle_dim_0.jpg,val,gas_cutbulge,angle+dim,defective/gas cutbulge/gascutbulge.jpeg,1,0.798
+gascutbulge__angle_dim_1,crops/val/gascutbulge__angle_dim_1.jpg,val,gas_cutbulge,angle+dim,defective/gas cutbulge/gascutbulge.jpeg,1,0.787
+gascutbulge__angle_harsh_0,crops/val/gascutbulge__angle_harsh_0.jpg,val,gas_cutbulge,angle+harsh,defective/gas cutbulge/gascutbulge.jpeg,1,0.827
+gascutbulge__angle_harsh_1,crops/val/gascutbulge__angle_harsh_1.jpg,val,gas_cutbulge,angle+harsh,defective/gas cutbulge/gascutbulge.jpeg,1,0.805
+non_defect1__original_0,crops/train/non_defect1__original_0.jpg,train,non_defective,original,non defect images/Non defect1.jpeg,1,0.653
+non_defect1__lab_0,crops/train/non_defect1__lab_0.jpg,train,non_defective,lab,non defect images/Non defect1.jpeg,1,0.658
+non_defect1__lab_1,crops/train/non_defect1__lab_1.jpg,train,non_defective,lab,non defect images/Non defect1.jpeg,1,0.648
+non_defect1__clean_0,crops/train/non_defect1__clean_0.jpg,train,non_defective,clean,non defect images/Non defect1.jpeg,1,0.677
+non_defect1__clean_1,crops/train/non_defect1__clean_1.jpg,train,non_defective,clean,non defect images/Non defect1.jpeg,1,0.661
+non_defect1__harsh_0,crops/train/non_defect1__harsh_0.jpg,train,non_defective,harsh,non defect images/Non defect1.jpeg,1,0.675
+non_defect1__harsh_1,crops/train/non_defect1__harsh_1.jpg,train,non_defective,harsh,non defect images/Non defect1.jpeg,1,0.675
+non_defect1__angle_0,crops/train/non_defect1__angle_0.jpg,train,non_defective,angle,non defect images/Non defect1.jpeg,1,0.746
+non_defect1__angle_1,crops/train/non_defect1__angle_1.jpg,train,non_defective,angle,non defect images/Non defect1.jpeg,1,0.822
+non_defect1__glare_0,crops/train/non_defect1__glare_0.jpg,train,non_defective,glare,non defect images/Non defect1.jpeg,1,0.726
+non_defect1__glare_1,crops/train/non_defect1__glare_1.jpg,train,non_defective,glare,non defect images/Non defect1.jpeg,1,0.654
+non_defect1__dim_0,crops/train/non_defect1__dim_0.jpg,train,non_defective,dim,non defect images/Non defect1.jpeg,1,0.565
+non_defect1__dim_1,crops/train/non_defect1__dim_1.jpg,train,non_defective,dim,non defect images/Non defect1.jpeg,1,0.572
+non_defect1__angle_glare_0,crops/train/non_defect1__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/Non defect1.jpeg,1,0.814
+non_defect1__angle_glare_1,crops/train/non_defect1__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/Non defect1.jpeg,1,0.86
+non_defect1__angle_dim_0,crops/train/non_defect1__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/Non defect1.jpeg,1,0.776
+non_defect1__angle_dim_1,crops/train/non_defect1__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/Non defect1.jpeg,1,0.614
+non_defect1__angle_harsh_0,crops/train/non_defect1__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/Non defect1.jpeg,1,0.81
+non_defect1__angle_harsh_1,crops/train/non_defect1__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/Non defect1.jpeg,1,0.891
+non_defct15__original_0,crops/train/non_defct15__original_0.jpg,train,non_defective,original,non defect images/non defct15.jpeg,1,0.906
+non_defct15__lab_0,crops/train/non_defct15__lab_0.jpg,train,non_defective,lab,non defect images/non defct15.jpeg,1,0.905
+non_defct15__lab_1,crops/train/non_defct15__lab_1.jpg,train,non_defective,lab,non defect images/non defct15.jpeg,1,0.905
+non_defct15__clean_0,crops/train/non_defct15__clean_0.jpg,train,non_defective,clean,non defect images/non defct15.jpeg,1,0.905
+non_defct15__clean_1,crops/train/non_defct15__clean_1.jpg,train,non_defective,clean,non defect images/non defct15.jpeg,1,0.899
+non_defct15__harsh_0,crops/train/non_defct15__harsh_0.jpg,train,non_defective,harsh,non defect images/non defct15.jpeg,1,0.911
+non_defct15__harsh_1,crops/train/non_defct15__harsh_1.jpg,train,non_defective,harsh,non defect images/non defct15.jpeg,1,0.916
+non_defct15__angle_0,crops/train/non_defct15__angle_0.jpg,train,non_defective,angle,non defect images/non defct15.jpeg,1,0.917
+non_defct15__angle_1,crops/train/non_defct15__angle_1.jpg,train,non_defective,angle,non defect images/non defct15.jpeg,1,0.929
+non_defct15__glare_0,crops/train/non_defct15__glare_0.jpg,train,non_defective,glare,non defect images/non defct15.jpeg,1,0.898
+non_defct15__glare_1,crops/train/non_defct15__glare_1.jpg,train,non_defective,glare,non defect images/non defct15.jpeg,1,0.874
+non_defct15__dim_0,crops/train/non_defct15__dim_0.jpg,train,non_defective,dim,non defect images/non defct15.jpeg,1,0.905
+non_defct15__dim_1,crops/train/non_defct15__dim_1.jpg,train,non_defective,dim,non defect images/non defct15.jpeg,1,0.887
+non_defct15__angle_glare_0,crops/train/non_defct15__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defct15.jpeg,1,0.932
+non_defct15__angle_glare_1,crops/train/non_defct15__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defct15.jpeg,1,0.922
+non_defct15__angle_dim_0,crops/train/non_defct15__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defct15.jpeg,1,0.909
+non_defct15__angle_dim_1,crops/train/non_defct15__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defct15.jpeg,1,0.917
+non_defct15__angle_harsh_0,crops/train/non_defct15__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defct15.jpeg,1,0.939
+non_defct15__angle_harsh_1,crops/train/non_defct15__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defct15.jpeg,1,0.932
+non_defect_3__original_0,crops/train/non_defect_3__original_0.jpg,train,non_defective,original,non defect images/non defect 3.jpeg,1,0.541
+non_defect_3__lab_0,crops/train/non_defect_3__lab_0.jpg,train,non_defective,lab,non defect images/non defect 3.jpeg,1,0.523
+non_defect_3__lab_1,crops/train/non_defect_3__lab_1.jpg,train,non_defective,lab,non defect images/non defect 3.jpeg,1,0.522
+non_defect_3__clean_0,crops/train/non_defect_3__clean_0.jpg,train,non_defective,clean,non defect images/non defect 3.jpeg,1,0.575
+non_defect_3__clean_1,crops/train/non_defect_3__clean_1.jpg,train,non_defective,clean,non defect images/non defect 3.jpeg,1,0.581
+non_defect_3__harsh_0,crops/train/non_defect_3__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect 3.jpeg,1,0.676
+non_defect_3__harsh_1,crops/train/non_defect_3__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect 3.jpeg,1,0.562
+non_defect_3__angle_0,crops/train/non_defect_3__angle_0.jpg,train,non_defective,angle,non defect images/non defect 3.jpeg,1,0.748
+non_defect_3__angle_1,crops/train/non_defect_3__angle_1.jpg,train,non_defective,angle,non defect images/non defect 3.jpeg,1,0.514
+non_defect_3__glare_0,crops/train/non_defect_3__glare_0.jpg,train,non_defective,glare,non defect images/non defect 3.jpeg,1,0.457
+non_defect_3__glare_1,crops/train/non_defect_3__glare_1.jpg,train,non_defective,glare,non defect images/non defect 3.jpeg,1,0.513
+non_defect_3__dim_0,crops/train/non_defect_3__dim_0.jpg,train,non_defective,dim,non defect images/non defect 3.jpeg,1,0.629
+non_defect_3__dim_1,crops/train/non_defect_3__dim_1.jpg,train,non_defective,dim,non defect images/non defect 3.jpeg,1,0.597
+non_defect_3__angle_glare_0,crops/train/non_defect_3__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect 3.jpeg,1,0.584
+non_defect_3__angle_glare_1,crops/train/non_defect_3__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect 3.jpeg,1,0.624
+non_defect_3__angle_dim_0,crops/train/non_defect_3__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect 3.jpeg,1,0.708
+non_defect_3__angle_dim_1,crops/train/non_defect_3__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect 3.jpeg,1,0.726
+non_defect_3__angle_harsh_0,crops/train/non_defect_3__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect 3.jpeg,1,0.6
+non_defect_3__angle_harsh_1,crops/train/non_defect_3__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect 3.jpeg,1,0.73
+non_defect_4__original_0,crops/train/non_defect_4__original_0.jpg,train,non_defective,original,non defect images/non defect 4.jpeg,1,0.934
+non_defect_4__lab_0,crops/train/non_defect_4__lab_0.jpg,train,non_defective,lab,non defect images/non defect 4.jpeg,1,0.931
+non_defect_4__lab_1,crops/train/non_defect_4__lab_1.jpg,train,non_defective,lab,non defect images/non defect 4.jpeg,1,0.934
+non_defect_4__clean_0,crops/train/non_defect_4__clean_0.jpg,train,non_defective,clean,non defect images/non defect 4.jpeg,1,0.927
+non_defect_4__clean_1,crops/train/non_defect_4__clean_1.jpg,train,non_defective,clean,non defect images/non defect 4.jpeg,1,0.927
+non_defect_4__harsh_0,crops/train/non_defect_4__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect 4.jpeg,1,0.934
+non_defect_4__harsh_1,crops/train/non_defect_4__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect 4.jpeg,1,0.93
+non_defect_4__angle_0,crops/train/non_defect_4__angle_0.jpg,train,non_defective,angle,non defect images/non defect 4.jpeg,1,0.959
+non_defect_4__angle_1,crops/train/non_defect_4__angle_1.jpg,train,non_defective,angle,non defect images/non defect 4.jpeg,1,0.926
+non_defect_4__glare_0,crops/train/non_defect_4__glare_0.jpg,train,non_defective,glare,non defect images/non defect 4.jpeg,1,0.93
+non_defect_4__glare_1,crops/train/non_defect_4__glare_1.jpg,train,non_defective,glare,non defect images/non defect 4.jpeg,1,0.936
+non_defect_4__dim_0,crops/train/non_defect_4__dim_0.jpg,train,non_defective,dim,non defect images/non defect 4.jpeg,1,0.938
+non_defect_4__dim_1,crops/train/non_defect_4__dim_1.jpg,train,non_defective,dim,non defect images/non defect 4.jpeg,1,0.926
+non_defect_4__angle_glare_0,crops/train/non_defect_4__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect 4.jpeg,1,0.938
+non_defect_4__angle_glare_1,crops/train/non_defect_4__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect 4.jpeg,1,0.924
+non_defect_4__angle_dim_0,crops/train/non_defect_4__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect 4.jpeg,1,0.908
+non_defect_4__angle_dim_1,crops/train/non_defect_4__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect 4.jpeg,1,0.928
+non_defect_4__angle_harsh_0,crops/train/non_defect_4__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect 4.jpeg,1,0.95
+non_defect_4__angle_harsh_1,crops/train/non_defect_4__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect 4.jpeg,1,0.939
+non_defect10__original_0,crops/val/non_defect10__original_0.jpg,val,non_defective,original,non defect images/non defect10.jpeg,1,0.914
+non_defect10__lab_0,crops/val/non_defect10__lab_0.jpg,val,non_defective,lab,non defect images/non defect10.jpeg,1,0.917
+non_defect10__lab_1,crops/val/non_defect10__lab_1.jpg,val,non_defective,lab,non defect images/non defect10.jpeg,1,0.917
+non_defect10__clean_0,crops/val/non_defect10__clean_0.jpg,val,non_defective,clean,non defect images/non defect10.jpeg,1,0.898
+non_defect10__clean_1,crops/val/non_defect10__clean_1.jpg,val,non_defective,clean,non defect images/non defect10.jpeg,1,0.9
+non_defect10__harsh_0,crops/val/non_defect10__harsh_0.jpg,val,non_defective,harsh,non defect images/non defect10.jpeg,1,0.909
+non_defect10__harsh_1,crops/val/non_defect10__harsh_1.jpg,val,non_defective,harsh,non defect images/non defect10.jpeg,1,0.895
+non_defect10__angle_0,crops/val/non_defect10__angle_0.jpg,val,non_defective,angle,non defect images/non defect10.jpeg,1,0.922
+non_defect10__angle_1,crops/val/non_defect10__angle_1.jpg,val,non_defective,angle,non defect images/non defect10.jpeg,1,0.93
+non_defect10__glare_0,crops/val/non_defect10__glare_0.jpg,val,non_defective,glare,non defect images/non defect10.jpeg,1,0.913
+non_defect10__glare_1,crops/val/non_defect10__glare_1.jpg,val,non_defective,glare,non defect images/non defect10.jpeg,1,0.909
+non_defect10__dim_0,crops/val/non_defect10__dim_0.jpg,val,non_defective,dim,non defect images/non defect10.jpeg,1,0.925
+non_defect10__dim_1,crops/val/non_defect10__dim_1.jpg,val,non_defective,dim,non defect images/non defect10.jpeg,1,0.917
+non_defect10__angle_glare_0,crops/val/non_defect10__angle_glare_0.jpg,val,non_defective,angle+glare,non defect images/non defect10.jpeg,1,0.921
+non_defect10__angle_glare_1,crops/val/non_defect10__angle_glare_1.jpg,val,non_defective,angle+glare,non defect images/non defect10.jpeg,1,0.901
+non_defect10__angle_dim_0,crops/val/non_defect10__angle_dim_0.jpg,val,non_defective,angle+dim,non defect images/non defect10.jpeg,1,0.89
+non_defect10__angle_dim_1,crops/val/non_defect10__angle_dim_1.jpg,val,non_defective,angle+dim,non defect images/non defect10.jpeg,1,0.928
+non_defect10__angle_harsh_0,crops/val/non_defect10__angle_harsh_0.jpg,val,non_defective,angle+harsh,non defect images/non defect10.jpeg,1,0.921
+non_defect10__angle_harsh_1,crops/val/non_defect10__angle_harsh_1.jpg,val,non_defective,angle+harsh,non defect images/non defect10.jpeg,1,0.942
+non_defect11__original_0,crops/train/non_defect11__original_0.jpg,train,non_defective,original,non defect images/non defect11.jpeg,1,0.924
+non_defect11__lab_0,crops/train/non_defect11__lab_0.jpg,train,non_defective,lab,non defect images/non defect11.jpeg,1,0.922
+non_defect11__lab_1,crops/train/non_defect11__lab_1.jpg,train,non_defective,lab,non defect images/non defect11.jpeg,1,0.925
+non_defect11__clean_0,crops/train/non_defect11__clean_0.jpg,train,non_defective,clean,non defect images/non defect11.jpeg,1,0.917
+non_defect11__clean_1,crops/train/non_defect11__clean_1.jpg,train,non_defective,clean,non defect images/non defect11.jpeg,1,0.919
+non_defect11__harsh_0,crops/train/non_defect11__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect11.jpeg,1,0.936
+non_defect11__harsh_1,crops/train/non_defect11__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect11.jpeg,1,0.923
+non_defect11__angle_0,crops/train/non_defect11__angle_0.jpg,train,non_defective,angle,non defect images/non defect11.jpeg,1,0.959
+non_defect11__angle_1,crops/train/non_defect11__angle_1.jpg,train,non_defective,angle,non defect images/non defect11.jpeg,1,0.949
+non_defect11__glare_0,crops/train/non_defect11__glare_0.jpg,train,non_defective,glare,non defect images/non defect11.jpeg,1,0.925
+non_defect11__glare_1,crops/train/non_defect11__glare_1.jpg,train,non_defective,glare,non defect images/non defect11.jpeg,1,0.921
+non_defect11__dim_0,crops/train/non_defect11__dim_0.jpg,train,non_defective,dim,non defect images/non defect11.jpeg,1,0.924
+non_defect11__dim_1,crops/train/non_defect11__dim_1.jpg,train,non_defective,dim,non defect images/non defect11.jpeg,1,0.93
+non_defect11__angle_glare_0,crops/train/non_defect11__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect11.jpeg,1,0.927
+non_defect11__angle_glare_1,crops/train/non_defect11__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect11.jpeg,1,0.914
+non_defect11__angle_dim_0,crops/train/non_defect11__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect11.jpeg,1,0.932
+non_defect11__angle_dim_1,crops/train/non_defect11__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect11.jpeg,1,0.914
+non_defect11__angle_harsh_0,crops/train/non_defect11__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect11.jpeg,1,0.958
+non_defect11__angle_harsh_1,crops/train/non_defect11__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect11.jpeg,1,0.946
+non_defect12__original_0,crops/train/non_defect12__original_0.jpg,train,non_defective,original,non defect images/non defect12.jpeg,1,0.927
+non_defect12__lab_0,crops/train/non_defect12__lab_0.jpg,train,non_defective,lab,non defect images/non defect12.jpeg,1,0.926
+non_defect12__lab_1,crops/train/non_defect12__lab_1.jpg,train,non_defective,lab,non defect images/non defect12.jpeg,1,0.926
+non_defect12__clean_0,crops/train/non_defect12__clean_0.jpg,train,non_defective,clean,non defect images/non defect12.jpeg,1,0.912
+non_defect12__clean_1,crops/train/non_defect12__clean_1.jpg,train,non_defective,clean,non defect images/non defect12.jpeg,1,0.912
+non_defect12__harsh_0,crops/train/non_defect12__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect12.jpeg,1,0.917
+non_defect12__harsh_1,crops/train/non_defect12__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect12.jpeg,1,0.913
+non_defect12__angle_0,crops/train/non_defect12__angle_0.jpg,train,non_defective,angle,non defect images/non defect12.jpeg,1,0.93
+non_defect12__angle_1,crops/train/non_defect12__angle_1.jpg,train,non_defective,angle,non defect images/non defect12.jpeg,1,0.919
+non_defect12__glare_0,crops/train/non_defect12__glare_0.jpg,train,non_defective,glare,non defect images/non defect12.jpeg,1,0.929
+non_defect12__glare_1,crops/train/non_defect12__glare_1.jpg,train,non_defective,glare,non defect images/non defect12.jpeg,1,0.924
+non_defect12__dim_0,crops/train/non_defect12__dim_0.jpg,train,non_defective,dim,non defect images/non defect12.jpeg,1,0.915
+non_defect12__dim_1,crops/train/non_defect12__dim_1.jpg,train,non_defective,dim,non defect images/non defect12.jpeg,1,0.904
+non_defect12__angle_glare_0,crops/train/non_defect12__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect12.jpeg,1,0.922
+non_defect12__angle_glare_1,crops/train/non_defect12__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect12.jpeg,1,0.936
+non_defect12__angle_dim_0,crops/train/non_defect12__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect12.jpeg,1,0.962
+non_defect12__angle_dim_1,crops/train/non_defect12__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect12.jpeg,1,0.93
+non_defect12__angle_harsh_0,crops/train/non_defect12__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect12.jpeg,1,0.957
+non_defect12__angle_harsh_1,crops/train/non_defect12__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect12.jpeg,1,0.911
+non_defect13__original_0,crops/test/non_defect13__original_0.jpg,test,non_defective,original,non defect images/non defect13.jpeg,1,0.917
+non_defect13__lab_0,crops/test/non_defect13__lab_0.jpg,test,non_defective,lab,non defect images/non defect13.jpeg,1,0.912
+non_defect13__lab_1,crops/test/non_defect13__lab_1.jpg,test,non_defective,lab,non defect images/non defect13.jpeg,1,0.905
+non_defect13__clean_0,crops/test/non_defect13__clean_0.jpg,test,non_defective,clean,non defect images/non defect13.jpeg,1,0.909
+non_defect13__clean_1,crops/test/non_defect13__clean_1.jpg,test,non_defective,clean,non defect images/non defect13.jpeg,1,0.906
+non_defect13__harsh_0,crops/test/non_defect13__harsh_0.jpg,test,non_defective,harsh,non defect images/non defect13.jpeg,1,0.918
+non_defect13__harsh_1,crops/test/non_defect13__harsh_1.jpg,test,non_defective,harsh,non defect images/non defect13.jpeg,1,0.929
+non_defect13__angle_0,crops/test/non_defect13__angle_0.jpg,test,non_defective,angle,non defect images/non defect13.jpeg,1,0.923
+non_defect13__angle_1,crops/test/non_defect13__angle_1.jpg,test,non_defective,angle,non defect images/non defect13.jpeg,1,0.879
+non_defect13__glare_0,crops/test/non_defect13__glare_0.jpg,test,non_defective,glare,non defect images/non defect13.jpeg,1,0.912
+non_defect13__glare_1,crops/test/non_defect13__glare_1.jpg,test,non_defective,glare,non defect images/non defect13.jpeg,1,0.907
+non_defect13__dim_0,crops/test/non_defect13__dim_0.jpg,test,non_defective,dim,non defect images/non defect13.jpeg,1,0.923
+non_defect13__dim_1,crops/test/non_defect13__dim_1.jpg,test,non_defective,dim,non defect images/non defect13.jpeg,1,0.924
+non_defect13__angle_glare_0,crops/test/non_defect13__angle_glare_0.jpg,test,non_defective,angle+glare,non defect images/non defect13.jpeg,1,0.896
+non_defect13__angle_glare_1,crops/test/non_defect13__angle_glare_1.jpg,test,non_defective,angle+glare,non defect images/non defect13.jpeg,1,0.903
+non_defect13__angle_dim_0,crops/test/non_defect13__angle_dim_0.jpg,test,non_defective,angle+dim,non defect images/non defect13.jpeg,1,0.948
+non_defect13__angle_dim_1,crops/test/non_defect13__angle_dim_1.jpg,test,non_defective,angle+dim,non defect images/non defect13.jpeg,1,0.944
+non_defect13__angle_harsh_0,crops/test/non_defect13__angle_harsh_0.jpg,test,non_defective,angle+harsh,non defect images/non defect13.jpeg,1,0.925
+non_defect13__angle_harsh_1,crops/test/non_defect13__angle_harsh_1.jpg,test,non_defective,angle+harsh,non defect images/non defect13.jpeg,1,0.919
+non_defect14__original_0,crops/train/non_defect14__original_0.jpg,train,non_defective,original,non defect images/non defect14.jpeg,1,0.932
+non_defect14__lab_0,crops/train/non_defect14__lab_0.jpg,train,non_defective,lab,non defect images/non defect14.jpeg,1,0.928
+non_defect14__lab_1,crops/train/non_defect14__lab_1.jpg,train,non_defective,lab,non defect images/non defect14.jpeg,1,0.929
+non_defect14__clean_0,crops/train/non_defect14__clean_0.jpg,train,non_defective,clean,non defect images/non defect14.jpeg,1,0.927
+non_defect14__clean_1,crops/train/non_defect14__clean_1.jpg,train,non_defective,clean,non defect images/non defect14.jpeg,1,0.931
+non_defect14__harsh_0,crops/train/non_defect14__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect14.jpeg,1,0.924
+non_defect14__harsh_1,crops/train/non_defect14__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect14.jpeg,1,0.933
+non_defect14__angle_0,crops/train/non_defect14__angle_0.jpg,train,non_defective,angle,non defect images/non defect14.jpeg,1,0.915
+non_defect14__angle_1,crops/train/non_defect14__angle_1.jpg,train,non_defective,angle,non defect images/non defect14.jpeg,1,0.952
+non_defect14__glare_0,crops/train/non_defect14__glare_0.jpg,train,non_defective,glare,non defect images/non defect14.jpeg,1,0.932
+non_defect14__glare_1,crops/train/non_defect14__glare_1.jpg,train,non_defective,glare,non defect images/non defect14.jpeg,1,0.927
+non_defect14__dim_0,crops/train/non_defect14__dim_0.jpg,train,non_defective,dim,non defect images/non defect14.jpeg,1,0.924
+non_defect14__dim_1,crops/train/non_defect14__dim_1.jpg,train,non_defective,dim,non defect images/non defect14.jpeg,1,0.924
+non_defect14__angle_glare_0,crops/train/non_defect14__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect14.jpeg,1,0.921
+non_defect14__angle_glare_1,crops/train/non_defect14__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect14.jpeg,1,0.953
+non_defect14__angle_dim_0,crops/train/non_defect14__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect14.jpeg,1,0.929
+non_defect14__angle_dim_1,crops/train/non_defect14__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect14.jpeg,1,0.94
+non_defect14__angle_harsh_0,crops/train/non_defect14__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect14.jpeg,1,0.932
+non_defect14__angle_harsh_1,crops/train/non_defect14__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect14.jpeg,1,0.949
+non_defect15__original_0,crops/train/non_defect15__original_0.jpg,train,non_defective,original,non defect images/non defect15.jpeg,1,0.73
+non_defect15__lab_0,crops/train/non_defect15__lab_0.jpg,train,non_defective,lab,non defect images/non defect15.jpeg,1,0.748
+non_defect15__lab_1,crops/train/non_defect15__lab_1.jpg,train,non_defective,lab,non defect images/non defect15.jpeg,1,0.718
+non_defect15__clean_0,crops/train/non_defect15__clean_0.jpg,train,non_defective,clean,non defect images/non defect15.jpeg,1,0.723
+non_defect15__clean_1,crops/train/non_defect15__clean_1.jpg,train,non_defective,clean,non defect images/non defect15.jpeg,1,0.727
+non_defect15__harsh_0,crops/train/non_defect15__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect15.jpeg,1,0.771
+non_defect15__harsh_1,crops/train/non_defect15__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect15.jpeg,1,0.753
+non_defect15__angle_0,crops/train/non_defect15__angle_0.jpg,train,non_defective,angle,non defect images/non defect15.jpeg,1,0.749
+non_defect15__angle_1,crops/train/non_defect15__angle_1.jpg,train,non_defective,angle,non defect images/non defect15.jpeg,1,0.821
+non_defect15__glare_0,crops/train/non_defect15__glare_0.jpg,train,non_defective,glare,non defect images/non defect15.jpeg,1,0.699
+non_defect15__glare_1,crops/train/non_defect15__glare_1.jpg,train,non_defective,glare,non defect images/non defect15.jpeg,1,0.65
+non_defect15__dim_0,crops/train/non_defect15__dim_0.jpg,train,non_defective,dim,non defect images/non defect15.jpeg,1,0.779
+non_defect15__dim_1,crops/train/non_defect15__dim_1.jpg,train,non_defective,dim,non defect images/non defect15.jpeg,1,0.791
+non_defect15__angle_glare_0,crops/train/non_defect15__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect15.jpeg,1,0.724
+non_defect15__angle_glare_1,crops/train/non_defect15__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect15.jpeg,1,0.773
+non_defect15__angle_dim_0,crops/train/non_defect15__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect15.jpeg,1,0.792
+non_defect15__angle_dim_1,crops/train/non_defect15__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect15.jpeg,1,0.689
+non_defect15__angle_harsh_0,crops/train/non_defect15__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect15.jpeg,1,0.736
+non_defect15__angle_harsh_1,crops/train/non_defect15__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect15.jpeg,1,0.792
+non_defect16__original_0,crops/val/non_defect16__original_0.jpg,val,non_defective,original,non defect images/non defect16.jpeg,1,0.901
+non_defect16__lab_0,crops/val/non_defect16__lab_0.jpg,val,non_defective,lab,non defect images/non defect16.jpeg,1,0.902
+non_defect16__lab_1,crops/val/non_defect16__lab_1.jpg,val,non_defective,lab,non defect images/non defect16.jpeg,1,0.899
+non_defect16__clean_0,crops/val/non_defect16__clean_0.jpg,val,non_defective,clean,non defect images/non defect16.jpeg,1,0.88
+non_defect16__clean_1,crops/val/non_defect16__clean_1.jpg,val,non_defective,clean,non defect images/non defect16.jpeg,1,0.879
+non_defect16__harsh_0,crops/val/non_defect16__harsh_0.jpg,val,non_defective,harsh,non defect images/non defect16.jpeg,1,0.901
+non_defect16__harsh_1,crops/val/non_defect16__harsh_1.jpg,val,non_defective,harsh,non defect images/non defect16.jpeg,1,0.897
+non_defect16__angle_0,crops/val/non_defect16__angle_0.jpg,val,non_defective,angle,non defect images/non defect16.jpeg,1,0.925
+non_defect16__angle_1,crops/val/non_defect16__angle_1.jpg,val,non_defective,angle,non defect images/non defect16.jpeg,1,0.92
+non_defect16__glare_0,crops/val/non_defect16__glare_0.jpg,val,non_defective,glare,non defect images/non defect16.jpeg,1,0.883
+non_defect16__glare_1,crops/val/non_defect16__glare_1.jpg,val,non_defective,glare,non defect images/non defect16.jpeg,1,0.889
+non_defect16__dim_0,crops/val/non_defect16__dim_0.jpg,val,non_defective,dim,non defect images/non defect16.jpeg,1,0.891
+non_defect16__dim_1,crops/val/non_defect16__dim_1.jpg,val,non_defective,dim,non defect images/non defect16.jpeg,1,0.886
+non_defect16__angle_glare_0,crops/val/non_defect16__angle_glare_0.jpg,val,non_defective,angle+glare,non defect images/non defect16.jpeg,1,0.926
+non_defect16__angle_glare_1,crops/val/non_defect16__angle_glare_1.jpg,val,non_defective,angle+glare,non defect images/non defect16.jpeg,1,0.901
+non_defect16__angle_dim_0,crops/val/non_defect16__angle_dim_0.jpg,val,non_defective,angle+dim,non defect images/non defect16.jpeg,1,0.945
+non_defect16__angle_dim_1,crops/val/non_defect16__angle_dim_1.jpg,val,non_defective,angle+dim,non defect images/non defect16.jpeg,1,0.948
+non_defect16__angle_harsh_0,crops/val/non_defect16__angle_harsh_0.jpg,val,non_defective,angle+harsh,non defect images/non defect16.jpeg,1,0.917
+non_defect16__angle_harsh_1,crops/val/non_defect16__angle_harsh_1.jpg,val,non_defective,angle+harsh,non defect images/non defect16.jpeg,1,0.893
+non_defect17__original_0,crops/val/non_defect17__original_0.jpg,val,non_defective,original,non defect images/non defect17.jpeg,1,0.924
+non_defect17__lab_0,crops/val/non_defect17__lab_0.jpg,val,non_defective,lab,non defect images/non defect17.jpeg,1,0.923
+non_defect17__lab_1,crops/val/non_defect17__lab_1.jpg,val,non_defective,lab,non defect images/non defect17.jpeg,1,0.919
+non_defect17__clean_0,crops/val/non_defect17__clean_0.jpg,val,non_defective,clean,non defect images/non defect17.jpeg,1,0.906
+non_defect17__clean_1,crops/val/non_defect17__clean_1.jpg,val,non_defective,clean,non defect images/non defect17.jpeg,1,0.917
+non_defect17__harsh_0,crops/val/non_defect17__harsh_0.jpg,val,non_defective,harsh,non defect images/non defect17.jpeg,1,0.935
+non_defect17__harsh_1,crops/val/non_defect17__harsh_1.jpg,val,non_defective,harsh,non defect images/non defect17.jpeg,1,0.935
+non_defect17__angle_0,crops/val/non_defect17__angle_0.jpg,val,non_defective,angle,non defect images/non defect17.jpeg,1,0.911
+non_defect17__angle_1,crops/val/non_defect17__angle_1.jpg,val,non_defective,angle,non defect images/non defect17.jpeg,1,0.935
+non_defect17__glare_0,crops/val/non_defect17__glare_0.jpg,val,non_defective,glare,non defect images/non defect17.jpeg,1,0.925
+non_defect17__glare_1,crops/val/non_defect17__glare_1.jpg,val,non_defective,glare,non defect images/non defect17.jpeg,1,0.924
+non_defect17__dim_0,crops/val/non_defect17__dim_0.jpg,val,non_defective,dim,non defect images/non defect17.jpeg,1,0.921
+non_defect17__dim_1,crops/val/non_defect17__dim_1.jpg,val,non_defective,dim,non defect images/non defect17.jpeg,1,0.917
+non_defect17__angle_glare_0,crops/val/non_defect17__angle_glare_0.jpg,val,non_defective,angle+glare,non defect images/non defect17.jpeg,1,0.92
+non_defect17__angle_glare_1,crops/val/non_defect17__angle_glare_1.jpg,val,non_defective,angle+glare,non defect images/non defect17.jpeg,1,0.896
+non_defect17__angle_dim_0,crops/val/non_defect17__angle_dim_0.jpg,val,non_defective,angle+dim,non defect images/non defect17.jpeg,1,0.904
+non_defect17__angle_dim_1,crops/val/non_defect17__angle_dim_1.jpg,val,non_defective,angle+dim,non defect images/non defect17.jpeg,1,0.908
+non_defect17__angle_harsh_0,crops/val/non_defect17__angle_harsh_0.jpg,val,non_defective,angle+harsh,non defect images/non defect17.jpeg,1,0.925
+non_defect17__angle_harsh_1,crops/val/non_defect17__angle_harsh_1.jpg,val,non_defective,angle+harsh,non defect images/non defect17.jpeg,1,0.916
+non_defect18__original_0,crops/test/non_defect18__original_0.jpg,test,non_defective,original,non defect images/non defect18.jpeg,1,0.926
+non_defect18__lab_0,crops/test/non_defect18__lab_0.jpg,test,non_defective,lab,non defect images/non defect18.jpeg,1,0.926
+non_defect18__lab_1,crops/test/non_defect18__lab_1.jpg,test,non_defective,lab,non defect images/non defect18.jpeg,1,0.927
+non_defect18__clean_0,crops/test/non_defect18__clean_0.jpg,test,non_defective,clean,non defect images/non defect18.jpeg,1,0.922
+non_defect18__clean_1,crops/test/non_defect18__clean_1.jpg,test,non_defective,clean,non defect images/non defect18.jpeg,1,0.923
+non_defect18__harsh_0,crops/test/non_defect18__harsh_0.jpg,test,non_defective,harsh,non defect images/non defect18.jpeg,1,0.916
+non_defect18__harsh_1,crops/test/non_defect18__harsh_1.jpg,test,non_defective,harsh,non defect images/non defect18.jpeg,1,0.924
+non_defect18__angle_0,crops/test/non_defect18__angle_0.jpg,test,non_defective,angle,non defect images/non defect18.jpeg,1,0.937
+non_defect18__angle_1,crops/test/non_defect18__angle_1.jpg,test,non_defective,angle,non defect images/non defect18.jpeg,1,0.925
+non_defect18__glare_0,crops/test/non_defect18__glare_0.jpg,test,non_defective,glare,non defect images/non defect18.jpeg,1,0.924
+non_defect18__glare_1,crops/test/non_defect18__glare_1.jpg,test,non_defective,glare,non defect images/non defect18.jpeg,1,0.928
+non_defect18__dim_0,crops/test/non_defect18__dim_0.jpg,test,non_defective,dim,non defect images/non defect18.jpeg,1,0.919
+non_defect18__dim_1,crops/test/non_defect18__dim_1.jpg,test,non_defective,dim,non defect images/non defect18.jpeg,1,0.919
+non_defect18__angle_glare_0,crops/test/non_defect18__angle_glare_0.jpg,test,non_defective,angle+glare,non defect images/non defect18.jpeg,1,0.952
+non_defect18__angle_glare_1,crops/test/non_defect18__angle_glare_1.jpg,test,non_defective,angle+glare,non defect images/non defect18.jpeg,1,0.958
+non_defect18__angle_dim_0,crops/test/non_defect18__angle_dim_0.jpg,test,non_defective,angle+dim,non defect images/non defect18.jpeg,1,0.912
+non_defect18__angle_dim_1,crops/test/non_defect18__angle_dim_1.jpg,test,non_defective,angle+dim,non defect images/non defect18.jpeg,1,0.947
+non_defect18__angle_harsh_0,crops/test/non_defect18__angle_harsh_0.jpg,test,non_defective,angle+harsh,non defect images/non defect18.jpeg,1,0.931
+non_defect18__angle_harsh_1,crops/test/non_defect18__angle_harsh_1.jpg,test,non_defective,angle+harsh,non defect images/non defect18.jpeg,1,0.908
+non_defect2__original_0,crops/train/non_defect2__original_0.jpg,train,non_defective,original,non defect images/non defect2.jpeg,1,0.699
+non_defect2__lab_0,crops/train/non_defect2__lab_0.jpg,train,non_defective,lab,non defect images/non defect2.jpeg,1,0.706
+non_defect2__lab_1,crops/train/non_defect2__lab_1.jpg,train,non_defective,lab,non defect images/non defect2.jpeg,1,0.668
+non_defect2__clean_0,crops/train/non_defect2__clean_0.jpg,train,non_defective,clean,non defect images/non defect2.jpeg,1,0.697
+non_defect2__clean_1,crops/train/non_defect2__clean_1.jpg,train,non_defective,clean,non defect images/non defect2.jpeg,1,0.704
+non_defect2__harsh_0,crops/train/non_defect2__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect2.jpeg,1,0.623
+non_defect2__harsh_1,crops/train/non_defect2__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect2.jpeg,1,0.595
+non_defect2__angle_0,crops/train/non_defect2__angle_0.jpg,train,non_defective,angle,non defect images/non defect2.jpeg,1,0.863
+non_defect2__angle_1,crops/train/non_defect2__angle_1.jpg,train,non_defective,angle,non defect images/non defect2.jpeg,1,0.623
+non_defect2__glare_0,crops/train/non_defect2__glare_0.jpg,train,non_defective,glare,non defect images/non defect2.jpeg,1,0.657
+non_defect2__glare_1,crops/train/non_defect2__glare_1.jpg,train,non_defective,glare,non defect images/non defect2.jpeg,1,0.671
+non_defect2__dim_0,crops/train/non_defect2__dim_0.jpg,train,non_defective,dim,non defect images/non defect2.jpeg,1,0.663
+non_defect2__dim_1,crops/train/non_defect2__dim_1.jpg,train,non_defective,dim,non defect images/non defect2.jpeg,1,0.589
+non_defect2__angle_glare_0,crops/train/non_defect2__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect2.jpeg,1,0.872
+non_defect2__angle_glare_1,crops/train/non_defect2__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect2.jpeg,1,0.645
+non_defect2__angle_dim_0,crops/train/non_defect2__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect2.jpeg,1,0.802
+non_defect2__angle_dim_1,crops/train/non_defect2__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect2.jpeg,1,0.502
+non_defect2__angle_harsh_0,crops/train/non_defect2__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect2.jpeg,1,0.649
+non_defect2__angle_harsh_1,crops/train/non_defect2__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect2.jpeg,1,0.691
+non_defect5__original_0,crops/train/non_defect5__original_0.jpg,train,non_defective,original,non defect images/non defect5.jpeg,1,0.903
+non_defect5__lab_0,crops/train/non_defect5__lab_0.jpg,train,non_defective,lab,non defect images/non defect5.jpeg,1,0.905
+non_defect5__lab_1,crops/train/non_defect5__lab_1.jpg,train,non_defective,lab,non defect images/non defect5.jpeg,1,0.906
+non_defect5__clean_0,crops/train/non_defect5__clean_0.jpg,train,non_defective,clean,non defect images/non defect5.jpeg,1,0.9
+non_defect5__clean_1,crops/train/non_defect5__clean_1.jpg,train,non_defective,clean,non defect images/non defect5.jpeg,1,0.897
+non_defect5__harsh_0,crops/train/non_defect5__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect5.jpeg,1,0.905
+non_defect5__harsh_1,crops/train/non_defect5__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect5.jpeg,1,0.905
+non_defect5__angle_0,crops/train/non_defect5__angle_0.jpg,train,non_defective,angle,non defect images/non defect5.jpeg,1,0.842
+non_defect5__angle_1,crops/train/non_defect5__angle_1.jpg,train,non_defective,angle,non defect images/non defect5.jpeg,1,0.896
+non_defect5__glare_0,crops/train/non_defect5__glare_0.jpg,train,non_defective,glare,non defect images/non defect5.jpeg,1,0.903
+non_defect5__glare_1,crops/train/non_defect5__glare_1.jpg,train,non_defective,glare,non defect images/non defect5.jpeg,1,0.904
+non_defect5__dim_0,crops/train/non_defect5__dim_0.jpg,train,non_defective,dim,non defect images/non defect5.jpeg,1,0.905
+non_defect5__dim_1,crops/train/non_defect5__dim_1.jpg,train,non_defective,dim,non defect images/non defect5.jpeg,1,0.895
+non_defect5__angle_glare_0,crops/train/non_defect5__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect5.jpeg,1,0.906
+non_defect5__angle_glare_1,crops/train/non_defect5__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect5.jpeg,1,0.916
+non_defect5__angle_dim_0,crops/train/non_defect5__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect5.jpeg,1,0.886
+non_defect5__angle_dim_1,crops/train/non_defect5__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect5.jpeg,1,0.876
+non_defect5__angle_harsh_0,crops/train/non_defect5__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect5.jpeg,1,0.898
+non_defect5__angle_harsh_1,crops/train/non_defect5__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect5.jpeg,1,0.905
+non_defect6__original_0,crops/test/non_defect6__original_0.jpg,test,non_defective,original,non defect images/non defect6.jpeg,1,0.934
+non_defect6__lab_0,crops/test/non_defect6__lab_0.jpg,test,non_defective,lab,non defect images/non defect6.jpeg,1,0.931
+non_defect6__lab_1,crops/test/non_defect6__lab_1.jpg,test,non_defective,lab,non defect images/non defect6.jpeg,1,0.93
+non_defect6__clean_0,crops/test/non_defect6__clean_0.jpg,test,non_defective,clean,non defect images/non defect6.jpeg,1,0.927
+non_defect6__clean_1,crops/test/non_defect6__clean_1.jpg,test,non_defective,clean,non defect images/non defect6.jpeg,1,0.929
+non_defect6__harsh_0,crops/test/non_defect6__harsh_0.jpg,test,non_defective,harsh,non defect images/non defect6.jpeg,1,0.931
+non_defect6__harsh_1,crops/test/non_defect6__harsh_1.jpg,test,non_defective,harsh,non defect images/non defect6.jpeg,1,0.929
+non_defect6__angle_0,crops/test/non_defect6__angle_0.jpg,test,non_defective,angle,non defect images/non defect6.jpeg,1,0.94
+non_defect6__angle_1,crops/test/non_defect6__angle_1.jpg,test,non_defective,angle,non defect images/non defect6.jpeg,1,0.919
+non_defect6__glare_0,crops/test/non_defect6__glare_0.jpg,test,non_defective,glare,non defect images/non defect6.jpeg,1,0.933
+non_defect6__glare_1,crops/test/non_defect6__glare_1.jpg,test,non_defective,glare,non defect images/non defect6.jpeg,1,0.928
+non_defect6__dim_0,crops/test/non_defect6__dim_0.jpg,test,non_defective,dim,non defect images/non defect6.jpeg,1,0.939
+non_defect6__dim_1,crops/test/non_defect6__dim_1.jpg,test,non_defective,dim,non defect images/non defect6.jpeg,1,0.934
+non_defect6__angle_glare_0,crops/test/non_defect6__angle_glare_0.jpg,test,non_defective,angle+glare,non defect images/non defect6.jpeg,1,0.935
+non_defect6__angle_glare_1,crops/test/non_defect6__angle_glare_1.jpg,test,non_defective,angle+glare,non defect images/non defect6.jpeg,1,0.93
+non_defect6__angle_dim_0,crops/test/non_defect6__angle_dim_0.jpg,test,non_defective,angle+dim,non defect images/non defect6.jpeg,1,0.953
+non_defect6__angle_dim_1,crops/test/non_defect6__angle_dim_1.jpg,test,non_defective,angle+dim,non defect images/non defect6.jpeg,1,0.937
+non_defect6__angle_harsh_0,crops/test/non_defect6__angle_harsh_0.jpg,test,non_defective,angle+harsh,non defect images/non defect6.jpeg,1,0.944
+non_defect6__angle_harsh_1,crops/test/non_defect6__angle_harsh_1.jpg,test,non_defective,angle+harsh,non defect images/non defect6.jpeg,1,0.911
+non_defect7__original_0,crops/train/non_defect7__original_0.jpg,train,non_defective,original,non defect images/non defect7.jpeg,1,0.903
+non_defect7__lab_0,crops/train/non_defect7__lab_0.jpg,train,non_defective,lab,non defect images/non defect7.jpeg,1,0.905
+non_defect7__lab_1,crops/train/non_defect7__lab_1.jpg,train,non_defective,lab,non defect images/non defect7.jpeg,1,0.905
+non_defect7__clean_0,crops/train/non_defect7__clean_0.jpg,train,non_defective,clean,non defect images/non defect7.jpeg,1,0.898
+non_defect7__clean_1,crops/train/non_defect7__clean_1.jpg,train,non_defective,clean,non defect images/non defect7.jpeg,1,0.896
+non_defect7__harsh_0,crops/train/non_defect7__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect7.jpeg,1,0.903
+non_defect7__harsh_1,crops/train/non_defect7__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect7.jpeg,1,0.908
+non_defect7__angle_0,crops/train/non_defect7__angle_0.jpg,train,non_defective,angle,non defect images/non defect7.jpeg,1,0.924
+non_defect7__angle_1,crops/train/non_defect7__angle_1.jpg,train,non_defective,angle,non defect images/non defect7.jpeg,1,0.938
+non_defect7__glare_0,crops/train/non_defect7__glare_0.jpg,train,non_defective,glare,non defect images/non defect7.jpeg,1,0.9
+non_defect7__glare_1,crops/train/non_defect7__glare_1.jpg,train,non_defective,glare,non defect images/non defect7.jpeg,1,0.911
+non_defect7__dim_0,crops/train/non_defect7__dim_0.jpg,train,non_defective,dim,non defect images/non defect7.jpeg,1,0.897
+non_defect7__dim_1,crops/train/non_defect7__dim_1.jpg,train,non_defective,dim,non defect images/non defect7.jpeg,1,0.907
+non_defect7__angle_glare_0,crops/train/non_defect7__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect7.jpeg,1,0.92
+non_defect7__angle_glare_1,crops/train/non_defect7__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect7.jpeg,1,0.886
+non_defect7__angle_dim_0,crops/train/non_defect7__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect7.jpeg,1,0.902
+non_defect7__angle_dim_1,crops/train/non_defect7__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect7.jpeg,1,0.893
+non_defect7__angle_harsh_0,crops/train/non_defect7__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect7.jpeg,1,0.95
+non_defect7__angle_harsh_1,crops/train/non_defect7__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect7.jpeg,1,0.875
+non_defect8__original_0,crops/train/non_defect8__original_0.jpg,train,non_defective,original,non defect images/non defect8.jpeg,1,0.901
+non_defect8__lab_0,crops/train/non_defect8__lab_0.jpg,train,non_defective,lab,non defect images/non defect8.jpeg,1,0.896
+non_defect8__lab_1,crops/train/non_defect8__lab_1.jpg,train,non_defective,lab,non defect images/non defect8.jpeg,1,0.898
+non_defect8__clean_0,crops/train/non_defect8__clean_0.jpg,train,non_defective,clean,non defect images/non defect8.jpeg,1,0.878
+non_defect8__clean_1,crops/train/non_defect8__clean_1.jpg,train,non_defective,clean,non defect images/non defect8.jpeg,1,0.884
+non_defect8__harsh_0,crops/train/non_defect8__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect8.jpeg,1,0.899
+non_defect8__harsh_1,crops/train/non_defect8__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect8.jpeg,1,0.902
+non_defect8__angle_0,crops/train/non_defect8__angle_0.jpg,train,non_defective,angle,non defect images/non defect8.jpeg,1,0.916
+non_defect8__angle_1,crops/train/non_defect8__angle_1.jpg,train,non_defective,angle,non defect images/non defect8.jpeg,1,0.865
+non_defect8__glare_0,crops/train/non_defect8__glare_0.jpg,train,non_defective,glare,non defect images/non defect8.jpeg,1,0.89
+non_defect8__glare_1,crops/train/non_defect8__glare_1.jpg,train,non_defective,glare,non defect images/non defect8.jpeg,1,0.859
+non_defect8__dim_0,crops/train/non_defect8__dim_0.jpg,train,non_defective,dim,non defect images/non defect8.jpeg,1,0.876
+non_defect8__dim_1,crops/train/non_defect8__dim_1.jpg,train,non_defective,dim,non defect images/non defect8.jpeg,1,0.872
+non_defect8__angle_glare_0,crops/train/non_defect8__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect8.jpeg,1,0.953
+non_defect8__angle_glare_1,crops/train/non_defect8__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect8.jpeg,1,0.941
+non_defect8__angle_dim_0,crops/train/non_defect8__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect8.jpeg,1,0.912
+non_defect8__angle_dim_1,crops/train/non_defect8__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect8.jpeg,1,0.93
+non_defect8__angle_harsh_0,crops/train/non_defect8__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect8.jpeg,1,0.902
+non_defect8__angle_harsh_1,crops/train/non_defect8__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect8.jpeg,1,0.79
+non_defect9__original_0,crops/train/non_defect9__original_0.jpg,train,non_defective,original,non defect images/non defect9.jpeg,1,0.914
+non_defect9__lab_0,crops/train/non_defect9__lab_0.jpg,train,non_defective,lab,non defect images/non defect9.jpeg,1,0.918
+non_defect9__lab_1,crops/train/non_defect9__lab_1.jpg,train,non_defective,lab,non defect images/non defect9.jpeg,1,0.917
+non_defect9__clean_0,crops/train/non_defect9__clean_0.jpg,train,non_defective,clean,non defect images/non defect9.jpeg,1,0.907
+non_defect9__clean_1,crops/train/non_defect9__clean_1.jpg,train,non_defective,clean,non defect images/non defect9.jpeg,1,0.902
+non_defect9__harsh_0,crops/train/non_defect9__harsh_0.jpg,train,non_defective,harsh,non defect images/non defect9.jpeg,1,0.917
+non_defect9__harsh_1,crops/train/non_defect9__harsh_1.jpg,train,non_defective,harsh,non defect images/non defect9.jpeg,1,0.895
+non_defect9__angle_0,crops/train/non_defect9__angle_0.jpg,train,non_defective,angle,non defect images/non defect9.jpeg,1,0.938
+non_defect9__angle_1,crops/train/non_defect9__angle_1.jpg,train,non_defective,angle,non defect images/non defect9.jpeg,1,0.958
+non_defect9__glare_0,crops/train/non_defect9__glare_0.jpg,train,non_defective,glare,non defect images/non defect9.jpeg,1,0.904
+non_defect9__glare_1,crops/train/non_defect9__glare_1.jpg,train,non_defective,glare,non defect images/non defect9.jpeg,1,0.913
+non_defect9__dim_0,crops/train/non_defect9__dim_0.jpg,train,non_defective,dim,non defect images/non defect9.jpeg,1,0.917
+non_defect9__dim_1,crops/train/non_defect9__dim_1.jpg,train,non_defective,dim,non defect images/non defect9.jpeg,1,0.925
+non_defect9__angle_glare_0,crops/train/non_defect9__angle_glare_0.jpg,train,non_defective,angle+glare,non defect images/non defect9.jpeg,1,0.937
+non_defect9__angle_glare_1,crops/train/non_defect9__angle_glare_1.jpg,train,non_defective,angle+glare,non defect images/non defect9.jpeg,1,0.917
+non_defect9__angle_dim_0,crops/train/non_defect9__angle_dim_0.jpg,train,non_defective,angle+dim,non defect images/non defect9.jpeg,1,0.924
+non_defect9__angle_dim_1,crops/train/non_defect9__angle_dim_1.jpg,train,non_defective,angle+dim,non defect images/non defect9.jpeg,1,0.949
+non_defect9__angle_harsh_0,crops/train/non_defect9__angle_harsh_0.jpg,train,non_defective,angle+harsh,non defect images/non defect9.jpeg,1,0.952
+non_defect9__angle_harsh_1,crops/train/non_defect9__angle_harsh_1.jpg,train,non_defective,angle+harsh,non defect images/non defect9.jpeg,1,0.931
+dent_new_back__original_0,crops/train/dent_new_back__original_0.jpg,train,dent,original,new_dent_upload/dent_back_jpg.jpeg,1,0.931
+dent_new_back__lab_0,crops/train/dent_new_back__lab_0.jpg,train,dent,lab,new_dent_upload/dent_back_jpg.jpeg,1,0.929
+dent_new_back__lab_1,crops/train/dent_new_back__lab_1.jpg,train,dent,lab,new_dent_upload/dent_back_jpg.jpeg,1,0.928
+dent_new_back__lab_2,crops/train/dent_new_back__lab_2.jpg,train,dent,lab,new_dent_upload/dent_back_jpg.jpeg,1,0.93
+dent_new_back__lab_3,crops/train/dent_new_back__lab_3.jpg,train,dent,lab,new_dent_upload/dent_back_jpg.jpeg,1,0.93
+dent_new_back__lab_4,crops/train/dent_new_back__lab_4.jpg,train,dent,lab,new_dent_upload/dent_back_jpg.jpeg,1,0.927
+dent_new_back__lab_5,crops/train/dent_new_back__lab_5.jpg,train,dent,lab,new_dent_upload/dent_back_jpg.jpeg,1,0.931
+dent_new_back__clean_0,crops/train/dent_new_back__clean_0.jpg,train,dent,clean,new_dent_upload/dent_back_jpg.jpeg,1,0.919
+dent_new_back__clean_1,crops/train/dent_new_back__clean_1.jpg,train,dent,clean,new_dent_upload/dent_back_jpg.jpeg,1,0.913
+dent_new_back__clean_2,crops/train/dent_new_back__clean_2.jpg,train,dent,clean,new_dent_upload/dent_back_jpg.jpeg,1,0.92
+dent_new_back__clean_3,crops/train/dent_new_back__clean_3.jpg,train,dent,clean,new_dent_upload/dent_back_jpg.jpeg,1,0.911
+dent_new_back__clean_4,crops/train/dent_new_back__clean_4.jpg,train,dent,clean,new_dent_upload/dent_back_jpg.jpeg,1,0.913
+dent_new_back__clean_5,crops/train/dent_new_back__clean_5.jpg,train,dent,clean,new_dent_upload/dent_back_jpg.jpeg,1,0.907
+dent_new_back__harsh_0,crops/train/dent_new_back__harsh_0.jpg,train,dent,harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.925
+dent_new_back__harsh_1,crops/train/dent_new_back__harsh_1.jpg,train,dent,harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.914
+dent_new_back__harsh_2,crops/train/dent_new_back__harsh_2.jpg,train,dent,harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.917
+dent_new_back__harsh_3,crops/train/dent_new_back__harsh_3.jpg,train,dent,harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.917
+dent_new_back__harsh_4,crops/train/dent_new_back__harsh_4.jpg,train,dent,harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.919
+dent_new_back__harsh_5,crops/train/dent_new_back__harsh_5.jpg,train,dent,harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.91
+dent_new_back__angle_0,crops/train/dent_new_back__angle_0.jpg,train,dent,angle,new_dent_upload/dent_back_jpg.jpeg,1,0.908
+dent_new_back__angle_1,crops/train/dent_new_back__angle_1.jpg,train,dent,angle,new_dent_upload/dent_back_jpg.jpeg,1,0.946
+dent_new_back__angle_2,crops/train/dent_new_back__angle_2.jpg,train,dent,angle,new_dent_upload/dent_back_jpg.jpeg,1,0.885
+dent_new_back__angle_3,crops/train/dent_new_back__angle_3.jpg,train,dent,angle,new_dent_upload/dent_back_jpg.jpeg,1,0.921
+dent_new_back__angle_4,crops/train/dent_new_back__angle_4.jpg,train,dent,angle,new_dent_upload/dent_back_jpg.jpeg,1,0.923
+dent_new_back__angle_5,crops/train/dent_new_back__angle_5.jpg,train,dent,angle,new_dent_upload/dent_back_jpg.jpeg,1,0.923
+dent_new_back__glare_0,crops/train/dent_new_back__glare_0.jpg,train,dent,glare,new_dent_upload/dent_back_jpg.jpeg,1,0.923
+dent_new_back__glare_1,crops/train/dent_new_back__glare_1.jpg,train,dent,glare,new_dent_upload/dent_back_jpg.jpeg,1,0.938
+dent_new_back__glare_2,crops/train/dent_new_back__glare_2.jpg,train,dent,glare,new_dent_upload/dent_back_jpg.jpeg,1,0.93
+dent_new_back__glare_3,crops/train/dent_new_back__glare_3.jpg,train,dent,glare,new_dent_upload/dent_back_jpg.jpeg,1,0.944
+dent_new_back__glare_4,crops/train/dent_new_back__glare_4.jpg,train,dent,glare,new_dent_upload/dent_back_jpg.jpeg,1,0.93
+dent_new_back__glare_5,crops/train/dent_new_back__glare_5.jpg,train,dent,glare,new_dent_upload/dent_back_jpg.jpeg,1,0.938
+dent_new_back__dim_0,crops/train/dent_new_back__dim_0.jpg,train,dent,dim,new_dent_upload/dent_back_jpg.jpeg,1,0.926
+dent_new_back__dim_1,crops/train/dent_new_back__dim_1.jpg,train,dent,dim,new_dent_upload/dent_back_jpg.jpeg,1,0.931
+dent_new_back__dim_2,crops/train/dent_new_back__dim_2.jpg,train,dent,dim,new_dent_upload/dent_back_jpg.jpeg,1,0.925
+dent_new_back__dim_3,crops/train/dent_new_back__dim_3.jpg,train,dent,dim,new_dent_upload/dent_back_jpg.jpeg,1,0.934
+dent_new_back__dim_4,crops/train/dent_new_back__dim_4.jpg,train,dent,dim,new_dent_upload/dent_back_jpg.jpeg,1,0.922
+dent_new_back__dim_5,crops/train/dent_new_back__dim_5.jpg,train,dent,dim,new_dent_upload/dent_back_jpg.jpeg,1,0.925
+dent_new_back__angle_glare_0,crops/train/dent_new_back__angle_glare_0.jpg,train,dent,angle+glare,new_dent_upload/dent_back_jpg.jpeg,1,0.883
+dent_new_back__angle_glare_1,crops/train/dent_new_back__angle_glare_1.jpg,train,dent,angle+glare,new_dent_upload/dent_back_jpg.jpeg,1,0.837
+dent_new_back__angle_glare_2,crops/train/dent_new_back__angle_glare_2.jpg,train,dent,angle+glare,new_dent_upload/dent_back_jpg.jpeg,1,0.933
+dent_new_back__angle_glare_3,crops/train/dent_new_back__angle_glare_3.jpg,train,dent,angle+glare,new_dent_upload/dent_back_jpg.jpeg,1,0.892
+dent_new_back__angle_glare_4,crops/train/dent_new_back__angle_glare_4.jpg,train,dent,angle+glare,new_dent_upload/dent_back_jpg.jpeg,1,0.922
+dent_new_back__angle_glare_5,crops/train/dent_new_back__angle_glare_5.jpg,train,dent,angle+glare,new_dent_upload/dent_back_jpg.jpeg,1,0.867
+dent_new_back__angle_dim_0,crops/train/dent_new_back__angle_dim_0.jpg,train,dent,angle+dim,new_dent_upload/dent_back_jpg.jpeg,1,0.894
+dent_new_back__angle_dim_1,crops/train/dent_new_back__angle_dim_1.jpg,train,dent,angle+dim,new_dent_upload/dent_back_jpg.jpeg,1,0.826
+dent_new_back__angle_dim_2,crops/train/dent_new_back__angle_dim_2.jpg,train,dent,angle+dim,new_dent_upload/dent_back_jpg.jpeg,1,0.917
+dent_new_back__angle_dim_3,crops/train/dent_new_back__angle_dim_3.jpg,train,dent,angle+dim,new_dent_upload/dent_back_jpg.jpeg,1,0.83
+dent_new_back__angle_dim_4,crops/train/dent_new_back__angle_dim_4.jpg,train,dent,angle+dim,new_dent_upload/dent_back_jpg.jpeg,1,0.866
+dent_new_back__angle_dim_5,crops/train/dent_new_back__angle_dim_5.jpg,train,dent,angle+dim,new_dent_upload/dent_back_jpg.jpeg,1,0.869
+dent_new_back__angle_harsh_0,crops/train/dent_new_back__angle_harsh_0.jpg,train,dent,angle+harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.893
+dent_new_back__angle_harsh_1,crops/train/dent_new_back__angle_harsh_1.jpg,train,dent,angle+harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.858
+dent_new_back__angle_harsh_2,crops/train/dent_new_back__angle_harsh_2.jpg,train,dent,angle+harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.88
+dent_new_back__angle_harsh_3,crops/train/dent_new_back__angle_harsh_3.jpg,train,dent,angle+harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.859
+dent_new_back__angle_harsh_4,crops/train/dent_new_back__angle_harsh_4.jpg,train,dent,angle+harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.901
+dent_new_back__angle_harsh_5,crops/train/dent_new_back__angle_harsh_5.jpg,train,dent,angle+harsh,new_dent_upload/dent_back_jpg.jpeg,1,0.769
+dent_new_front__original_0,crops/test/dent_new_front__original_0.jpg,test,dent,original,new_dent_upload/dent_front_jpg.jpeg,1,0.841
+dent_new_front__lab_0,crops/test/dent_new_front__lab_0.jpg,test,dent,lab,new_dent_upload/dent_front_jpg.jpeg,1,0.832
+dent_new_front__lab_1,crops/test/dent_new_front__lab_1.jpg,test,dent,lab,new_dent_upload/dent_front_jpg.jpeg,1,0.833
+dent_new_front__lab_2,crops/test/dent_new_front__lab_2.jpg,test,dent,lab,new_dent_upload/dent_front_jpg.jpeg,1,0.83
+dent_new_front__lab_3,crops/test/dent_new_front__lab_3.jpg,test,dent,lab,new_dent_upload/dent_front_jpg.jpeg,1,0.829
+dent_new_front__lab_4,crops/test/dent_new_front__lab_4.jpg,test,dent,lab,new_dent_upload/dent_front_jpg.jpeg,1,0.84
+dent_new_front__lab_5,crops/test/dent_new_front__lab_5.jpg,test,dent,lab,new_dent_upload/dent_front_jpg.jpeg,1,0.841
+dent_new_front__clean_0,crops/test/dent_new_front__clean_0.jpg,test,dent,clean,new_dent_upload/dent_front_jpg.jpeg,1,0.852
+dent_new_front__clean_1,crops/test/dent_new_front__clean_1.jpg,test,dent,clean,new_dent_upload/dent_front_jpg.jpeg,1,0.845
+dent_new_front__clean_2,crops/test/dent_new_front__clean_2.jpg,test,dent,clean,new_dent_upload/dent_front_jpg.jpeg,1,0.833
+dent_new_front__clean_3,crops/test/dent_new_front__clean_3.jpg,test,dent,clean,new_dent_upload/dent_front_jpg.jpeg,1,0.847
+dent_new_front__clean_4,crops/test/dent_new_front__clean_4.jpg,test,dent,clean,new_dent_upload/dent_front_jpg.jpeg,1,0.86
+dent_new_front__clean_5,crops/test/dent_new_front__clean_5.jpg,test,dent,clean,new_dent_upload/dent_front_jpg.jpeg,1,0.857
+dent_new_front__harsh_0,crops/test/dent_new_front__harsh_0.jpg,test,dent,harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.818
+dent_new_front__harsh_1,crops/test/dent_new_front__harsh_1.jpg,test,dent,harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.848
+dent_new_front__harsh_2,crops/test/dent_new_front__harsh_2.jpg,test,dent,harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.804
+dent_new_front__harsh_3,crops/test/dent_new_front__harsh_3.jpg,test,dent,harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.828
+dent_new_front__harsh_4,crops/test/dent_new_front__harsh_4.jpg,test,dent,harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.807
+dent_new_front__harsh_5,crops/test/dent_new_front__harsh_5.jpg,test,dent,harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.813
+dent_new_front__angle_0,crops/test/dent_new_front__angle_0.jpg,test,dent,angle,new_dent_upload/dent_front_jpg.jpeg,1,0.818
+dent_new_front__angle_1,crops/test/dent_new_front__angle_1.jpg,test,dent,angle,new_dent_upload/dent_front_jpg.jpeg,1,0.716
+dent_new_front__angle_2,crops/test/dent_new_front__angle_2.jpg,test,dent,angle,new_dent_upload/dent_front_jpg.jpeg,1,0.73
+dent_new_front__angle_3,crops/test/dent_new_front__angle_3.jpg,test,dent,angle,new_dent_upload/dent_front_jpg.jpeg,1,0.763
+dent_new_front__angle_4,crops/test/dent_new_front__angle_4.jpg,test,dent,angle,new_dent_upload/dent_front_jpg.jpeg,1,0.779
+dent_new_front__angle_5,crops/test/dent_new_front__angle_5.jpg,test,dent,angle,new_dent_upload/dent_front_jpg.jpeg,1,0.837
+dent_new_front__glare_0,crops/test/dent_new_front__glare_0.jpg,test,dent,glare,new_dent_upload/dent_front_jpg.jpeg,1,0.829
+dent_new_front__glare_1,crops/test/dent_new_front__glare_1.jpg,test,dent,glare,new_dent_upload/dent_front_jpg.jpeg,1,0.832
+dent_new_front__glare_2,crops/test/dent_new_front__glare_2.jpg,test,dent,glare,new_dent_upload/dent_front_jpg.jpeg,1,0.852
+dent_new_front__glare_3,crops/test/dent_new_front__glare_3.jpg,test,dent,glare,new_dent_upload/dent_front_jpg.jpeg,1,0.822
+dent_new_front__glare_4,crops/test/dent_new_front__glare_4.jpg,test,dent,glare,new_dent_upload/dent_front_jpg.jpeg,1,0.816
+dent_new_front__glare_5,crops/test/dent_new_front__glare_5.jpg,test,dent,glare,new_dent_upload/dent_front_jpg.jpeg,1,0.818
+dent_new_front__dim_0,crops/test/dent_new_front__dim_0.jpg,test,dent,dim,new_dent_upload/dent_front_jpg.jpeg,1,0.843
+dent_new_front__dim_1,crops/test/dent_new_front__dim_1.jpg,test,dent,dim,new_dent_upload/dent_front_jpg.jpeg,1,0.822
+dent_new_front__dim_2,crops/test/dent_new_front__dim_2.jpg,test,dent,dim,new_dent_upload/dent_front_jpg.jpeg,1,0.725
+dent_new_front__dim_3,crops/test/dent_new_front__dim_3.jpg,test,dent,dim,new_dent_upload/dent_front_jpg.jpeg,1,0.792
+dent_new_front__dim_4,crops/test/dent_new_front__dim_4.jpg,test,dent,dim,new_dent_upload/dent_front_jpg.jpeg,1,0.833
+dent_new_front__dim_5,crops/test/dent_new_front__dim_5.jpg,test,dent,dim,new_dent_upload/dent_front_jpg.jpeg,1,0.809
+dent_new_front__angle_glare_0,crops/test/dent_new_front__angle_glare_0.jpg,test,dent,angle+glare,new_dent_upload/dent_front_jpg.jpeg,1,0.669
+dent_new_front__angle_glare_1,crops/test/dent_new_front__angle_glare_1.jpg,test,dent,angle+glare,new_dent_upload/dent_front_jpg.jpeg,1,0.907
+dent_new_front__angle_glare_2,crops/test/dent_new_front__angle_glare_2.jpg,test,dent,angle+glare,new_dent_upload/dent_front_jpg.jpeg,1,0.696
+dent_new_front__angle_glare_3,crops/test/dent_new_front__angle_glare_3.jpg,test,dent,angle+glare,new_dent_upload/dent_front_jpg.jpeg,1,0.783
+dent_new_front__angle_glare_4,crops/test/dent_new_front__angle_glare_4.jpg,test,dent,angle+glare,new_dent_upload/dent_front_jpg.jpeg,1,0.824
+dent_new_front__angle_glare_5,crops/test/dent_new_front__angle_glare_5.jpg,test,dent,angle+glare,new_dent_upload/dent_front_jpg.jpeg,1,0.872
+dent_new_front__angle_dim_0,crops/test/dent_new_front__angle_dim_0.jpg,test,dent,angle+dim,new_dent_upload/dent_front_jpg.jpeg,1,0.908
+dent_new_front__angle_dim_1,crops/test/dent_new_front__angle_dim_1.jpg,test,dent,angle+dim,new_dent_upload/dent_front_jpg.jpeg,1,0.85
+dent_new_front__angle_dim_2,crops/test/dent_new_front__angle_dim_2.jpg,test,dent,angle+dim,new_dent_upload/dent_front_jpg.jpeg,1,0.838
+dent_new_front__angle_dim_3,crops/test/dent_new_front__angle_dim_3.jpg,test,dent,angle+dim,new_dent_upload/dent_front_jpg.jpeg,1,0.792
+dent_new_front__angle_dim_4,crops/test/dent_new_front__angle_dim_4.jpg,test,dent,angle+dim,new_dent_upload/dent_front_jpg.jpeg,1,0.782
+dent_new_front__angle_dim_5,crops/test/dent_new_front__angle_dim_5.jpg,test,dent,angle+dim,new_dent_upload/dent_front_jpg.jpeg,1,0.852
+dent_new_front__angle_harsh_0,crops/test/dent_new_front__angle_harsh_0.jpg,test,dent,angle+harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.698
+dent_new_front__angle_harsh_1,crops/test/dent_new_front__angle_harsh_1.jpg,test,dent,angle+harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.929
+dent_new_front__angle_harsh_2,crops/test/dent_new_front__angle_harsh_2.jpg,test,dent,angle+harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.844
+dent_new_front__angle_harsh_3,crops/test/dent_new_front__angle_harsh_3.jpg,test,dent,angle+harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.871
+dent_new_front__angle_harsh_4,crops/test/dent_new_front__angle_harsh_4.jpg,test,dent,angle+harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.798
+dent_new_front__angle_harsh_5,crops/test/dent_new_front__angle_harsh_5.jpg,test,dent,angle+harsh,new_dent_upload/dent_front_jpg.jpeg,1,0.879
