@@ -12,5 +12,5 @@ for p in a.images:
     r = ins.predict(np.asarray(im), a.model)
     if r.status != "ok": print(f"{os.path.basename(p)}: {r.message}  ({r.elapsed:.2f}s)"); continue
     for i, d in enumerate(r.detections):
-        print(f"{os.path.basename(p)} washer {i + 1}: {pretty(d.label)} {d.confidence:.1%}  P(defect)={d.p_defect:.1%}  "
-              f"[{', '.join(DISPLAY_NAMES[n] for n in d.models_used)}]  {r.elapsed:.2f}s")
+        print(f"{os.path.basename(p)} defect {i + 1}: {pretty(d.label)} {d.confidence:.1%}  "
+              f"detector={d.det_conf:.1%}  [{', '.join(DISPLAY_NAMES[n] for n in d.models_used)}]  {r.elapsed:.2f}s")

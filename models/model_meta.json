@@ -1,13 +1,26 @@
 {
-  "best": "mobilenet",
+  "best": "efficientnet",
   "order": [
+    "efficientnet",
     "mobilenet",
-    "resnet50",
-    "efficientnet"
+    "resnet50"
   ],
-  "val_macro_f1": {
-    "mobilenet": 0.537,
-    "resnet50": 0.529,
-    "efficientnet": 0.524
-  }
+  "val_macro_f1_present_classes": {
+    "efficientnet": 1.0,
+    "mobilenet": 0.9863,
+    "resnet50": 0.9802
+  },
+  "classes": [
+    "cutout_defect",
+    "dent_defect",
+    "dull_cutout_defect",
+    "dull_defect",
+    "non_defective"
+  ],
+  "validation_classes_present": [
+    1,
+    2,
+    3,
+    4
+  ]
 }

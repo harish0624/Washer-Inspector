@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['CutOut Defect', 'Dent Defect', 'Dull CutOut Defect', 'Dull Defect', 'Non-Defective']
+
+roboflow:
+  workspace: lejo-c
+  project: washers-uviju
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/lejo-c/washers-uviju/dataset/2

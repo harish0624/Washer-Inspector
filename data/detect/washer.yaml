@@ -1,5 +1,0 @@
-path: /home/claude/wp/data/detect
-train: images/train
-val: images/val
-names:
-  0: washer

@@ -37,8 +37,12 @@ class App(tk.Tk):
         bar = ttk.Frame(left); bar.pack(fill="x", pady=(10, 0))
         self.b_up = ttk.Button(bar, text="Upload image ...", command=self.upload, state="disabled"); self.b_up.pack(side="left")
         self.b_live = ttk.Button(bar, text="Start live camera", command=self.toggle_live, state="disabled"); self.b_live.pack(side="left", padx=6)
-        ttk.Label(bar, text="Camera #").pack(side="left"); self.cam = tk.IntVar(value=0)
-        ttk.Spinbox(bar, from_=0, to=9, width=3, textvariable=self.cam).pack(side="left", padx=3)
+        ttk.Label(bar, text="Camera:").pack(side="left")
+        self.cam = tk.StringVar(value="Camera 0")
+        self.cam_list = ttk.Combobox(bar, textvariable=self.cam, values=["Camera 0"], state="readonly", width=13)
+        self.cam_list.pack(side="left", padx=3)
+        self.b_scan = ttk.Button(bar, text="Find cameras", command=self.find_cameras)
+        self.b_scan.pack(side="left", padx=3)
         self.b_cap = ttk.Button(bar, text="Capture & analyze", command=self.capture, state="disabled"); self.b_cap.pack(side="left", padx=6)
         opt = ttk.LabelFrame(left, text="Options"); opt.pack(fill="x", pady=10)
         ttk.Label(opt, text="Model:").grid(row=0, column=0, padx=6, pady=6)
@@ -90,12 +94,49 @@ class App(tk.Tk):
             time.sleep(0.15)
             if self.cap is not None: self.cap.release(); self.cap = None
             self.status("Live camera stopped"); return
-        i = self.cam.get(); cap = cv2.VideoCapture(i, cv2.CAP_DSHOW) if os.name == "nt" else cv2.VideoCapture(i)
-        if not cap.isOpened(): messagebox.showerror("Camera", f"Could not open camera #{i}"); return
+        try:
+            i = int(self.cam.get().rsplit(" ", 1)[-1])
+        except ValueError:
+            i = 0
+        cap = self._open_camera(i)
+        if cap is None:
+            messagebox.showerror("Camera", f"Could not open camera {i}. Start the Iriun Webcam app on your phone and computer, then click Find cameras and try each listed camera.")
+            return
         cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640); cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480); cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)
         self.cap, self.live, self.still, self.latest, self.result = cap, True, None, None, None; self.hist.clear()
         self.b_live.config(text="Stop live camera"); self.b_cap.config(state="normal"); self.status("Live camera running")
         threading.Thread(target=self._cam_loop, daemon=True).start(); threading.Thread(target=self._infer_loop, daemon=True).start()
+
+    @staticmethod
+    def _open_camera(index):
+        # Iriun exposes the phone as a virtual webcam. On Windows it can be
+        # available through either DirectShow or Media Foundation depending
+        # on the installed driver, so try both before using OpenCV's default.
+        backends = (cv2.CAP_DSHOW, cv2.CAP_MSMF, cv2.CAP_ANY) if os.name == "nt" else (cv2.CAP_ANY,)
+        for backend in backends:
+            cap = cv2.VideoCapture(index, backend)
+            if cap.isOpened():
+                ok, _ = cap.read()
+                if ok:
+                    return cap
+            cap.release()
+        return None
+
+    def find_cameras(self):
+        self.status("Searching camera indexes 0–10 ...")
+        found = []
+        for i in range(11):
+            cap = self._open_camera(i)
+            if cap is not None:
+                found.append(f"Camera {i}")
+                cap.release()
+        if not found:
+            found = ["Camera 0"]
+            self.status("No camera found. Check that Iriun Webcam is running on both devices.")
+        else:
+            self.status(f"Found {len(found)} camera(s). Select the Iriun camera and start live mode.")
+        self.cam_list.configure(values=found)
+        self.cam.set(found[0])
 
     def _cam_loop(self):                                   # reads frames as fast as the camera delivers them
         while self.live and self.cap is not None:
@@ -164,7 +205,7 @@ class App(tk.Tk):
                 cv2.rectangle(d, (x0, y0), (x1, y1), col, t)
                 cv2.putText(d, f"{det.label.replace('_', ' ')} {det.confidence:.0%}", (x0, max(18, y0 - 8)), cv2.FONT_HERSHEY_SIMPLEX, max(0.5, w / 1100), col, t, cv2.LINE_AA)
         elif res is not None:
-            cv2.putText(d, "No results found", (12, 36), cv2.FONT_HERSHEY_SIMPLEX, max(0.8, w / 700), (230, 200, 40), t + 1, cv2.LINE_AA)
+            cv2.putText(d, "No labeled defect detected", (12, 36), cv2.FONT_HERSHEY_SIMPLEX, max(0.8, w / 700), (230, 200, 40), t + 1, cv2.LINE_AA)
         s = min(CW / w, CH / h); d = cv2.resize(d, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
         self.photo = ImageTk.PhotoImage(Image.fromarray(d)); self.canvas.delete("all"); self.canvas.create_image(CW // 2, CH // 2, image=self.photo)
 
@@ -173,19 +214,19 @@ class App(tk.Tk):
         self.result = r
         self.timing.config(text=f"{r.elapsed:.2f} s  (budget {TIME_BUDGET_S:.0f} s)")
         if r.status != "ok":
-            self.verdict.config(text="No results found", fg=GREY); self.info.config(text="No washer detected - centre the washer, use a plain\nbackground and good lighting.")
+            self.verdict.config(text="No washer detected", fg=GREY); self.info.config(text="Centre the washer in the frame and check the lighting.")
             self.tree.delete(*self.tree.get_children())
             for pb, lb in self.bars.values(): pb["value"] = 0; lb.config(text="0%")
-            if not live: self.status("No results found")
+            if not live: self.status("No labeled defect detected")
             return
         m = r.main
         if live:                                            # steady the live label: majority of the last 5 frames
             self.hist.append(m.label); lab, n = Counter(self.hist).most_common(1)[0]
             shown = lab if n >= 3 else m.label
         else: shown = m.label
-        self.verdict.config(text=pretty(shown), fg=RED if shown != GOOD_CLASS else GREEN)
-        extra = f"\n+ {len(r.detections) - 1} more washer(s) found" if len(r.detections) > 1 else ""
-        self.info.config(text=f"Confidence {m.confidence:.1%}   |   P(defective) {m.p_defect:.1%}\nWasher detected ({m.det_conf:.0%}), model: {', '.join(DISPLAY_NAMES[n] for n in m.models_used)}{extra}")
+        self.verdict.config(text=pretty(shown), fg=GREEN if shown == GOOD_CLASS else RED)
+        extra = f"\n+ {len(r.detections) - 1} more defect region(s) found" if len(r.detections) > 1 else ""
+        self.info.config(text=f"Class confidence {m.confidence:.1%}   |   P(defective) {m.p_defect:.1%}\nWasher/region confidence {m.det_conf:.0%}, model: {', '.join(DISPLAY_NAMES[n] for n in m.models_used)}{extra}")
         for c, (pb, lb) in self.bars.items(): v = m.probs.get(c, 0) * 100; pb["value"] = v; lb.config(text=f"{v:.0f}%")
         self.tree.delete(*self.tree.get_children())
         for n, pr in m.per_model.items(): top = max(pr, key=pr.get); self.tree.insert("", "end", values=(DISPLAY_NAMES[n], top.replace("_", " "), f"{pr[top]:.0%}"))

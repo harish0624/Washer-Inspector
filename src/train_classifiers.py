@@ -1,141 +1,236 @@
-"""Train MobileNetV2 / ResNet50 / EfficientNetB0 (timm, ImageNet weights) on the detector-made crops, export ONNX.
-
-CPU-friendly (cached) mode:: the frozen early layers are run ONCE per image (+ flips) and only the top
-blocks (+ new head) are fine-tuned. 
-
-    python -m src.train_classifiers --models mobilenet efficientnet resnet50
-"""
+"""Train the three defect classifiers from this dataset's four-class YOLO boxes."""
 from __future__ import annotations
-import argparse, json, time
-import numpy as np, pandas as pd, torch, torch.nn as nn, torch.nn.functional as F, timm
-from PIL import Image
-from sklearn.metrics import f1_score
-from sklearn.utils.class_weight import compute_class_weight
-from config import DATA_DIR, MODELS_DIR, REPORTS_DIR, TIMM_NAMES, CLS_SIZE, GOOD_CLASS
 
-MEAN = torch.tensor([0.485, 0.456, 0.406]).view(1, 3, 1, 1) * 255
-STD = torch.tensor([0.229, 0.224, 0.225]).view(1, 3, 1, 1) * 255
-CACHE = DATA_DIR / "cache"
+import argparse
+import json
+import random
+import re
+import time
+from collections import Counter
+from pathlib import Path
 
+import numpy as np
+import pandas as pd
+import timm
+import torch
+import torch.nn as nn
+import yaml
+from PIL import Image, ImageEnhance, ImageOps
+from sklearn.metrics import accuracy_score, f1_score
+from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
+from torchvision import transforms
 
-def build(name, num_classes):
-    m = timm.create_model(TIMM_NAMES[name], pretrained=False, num_classes=1000)
-    sd = torch.load(MODELS_DIR / "pretrained" / f"{name}.pth", map_location="cpu")
-    if "state_dict" in sd: sd = sd["state_dict"]
-    print(name, "load:", m.load_state_dict(sd, strict=False))
-    m.reset_classifier(num_classes)
-    return m
+from config import DATA_DIR, MODELS_DIR, REPORTS_DIR, TIMM_NAMES, CLS_SIZE
+from src.prepare_defect_data import prepare_defect_data
 
-
-def split(m, name):
-    """(frozen trunk, trainable top) such that top(trunk(x)) == m(x)."""
-    if name == "resnet50":
-        trunk = nn.Sequential(m.conv1, m.bn1, m.act1, m.maxpool, m.layer1, m.layer2, m.layer3)
-        top = nn.Sequential(m.layer4, m.global_pool, m.fc)
-    else:  # mobilenetv2_100 / efficientnet_b0 (timm EfficientNet class)
-        trunk = nn.Sequential(m.conv_stem, m.bn1, *m.blocks[:5])
-        top = nn.Sequential(*m.blocks[5:], m.conv_head, m.bn2, m.global_pool, nn.Dropout(0.2), m.classifier)
-    return trunk, top
+SLUGS = []
+MODEL_LRS = {"mobilenet": 2e-4, "resnet50": 1e-4, "efficientnet": 1.5e-4}
+MEAN = (0.485, 0.456, 0.406)
+STD = (0.229, 0.224, 0.225)
 
 
-def load_split(df, flips):
-    X, Y = [], []
-    for _, r in df.iterrows():
-        a = np.asarray(Image.open(DATA_DIR / r.crop_path).convert("RGB").resize((CLS_SIZE, CLS_SIZE)))
-        for f in flips:
-            b = a[:, ::-1] if f in ("h", "hv") else a
-            b = b[::-1] if f in ("v", "hv") else b
-            X.append(np.ascontiguousarray(b)); Y.append(r.y)
-    return torch.from_numpy(np.stack(X)).permute(0, 3, 1, 2).float(), torch.tensor(Y)
+def records_for(split, data_root):
+    rows = []
+    base = data_root / split
+    for label_file in sorted((base / "labels").glob("*.txt")):
+        image = next((base / "images" / f"{label_file.stem}{ext}"
+                      for ext in (".jpg", ".jpeg", ".png", ".bmp", ".webp")
+                      if (base / "images" / f"{label_file.stem}{ext}").exists()), None)
+        if image is None:
+            raise FileNotFoundError(f"No image matches {label_file}")
+        with Image.open(image) as im:
+            width, height = im.size
+        for line_no, line in enumerate(label_file.read_text(encoding="utf-8-sig").splitlines(), 1):
+            if not line.strip():
+                continue
+            vals = line.split()
+            cls = int(float(vals[0]))
+            coords = list(map(float, vals[1:]))
+            if len(coords) == 4:
+                xc, yc, bw, bh = coords
+            elif len(coords) >= 6 and len(coords) % 2 == 0:
+                xs, ys = coords[::2], coords[1::2]
+                xc, yc = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+                bw, bh = max(xs) - min(xs), max(ys) - min(ys)
+            else:
+                raise ValueError(f"Invalid YOLO box/polygon at {label_file}:{line_no}: {line}")
+            if not 0 <= cls < len(SLUGS):
+                raise ValueError(f"Unexpected class id {cls} in {label_file}")
+            rows.append({"image": image, "split": split, "class_id": cls,
+                         "box": (xc * width, yc * height, bw * width, bh * height)})
+    return rows
+
+
+def class_slugs(data_yaml):
+    spec = yaml.safe_load(data_yaml.read_text(encoding="utf-8"))
+    names = spec["names"]
+    if isinstance(names, dict):
+        names = [names[k] for k in sorted(names, key=lambda v: int(v))]
+    slugs = [re.sub(r"[^a-z0-9]+", "_", str(name).lower()).strip("_") for name in names]
+    if len(slugs) < 2 or len(set(slugs)) != len(slugs):
+        raise ValueError(f"Expected distinct dataset class names, found {names}")
+    if int(spec.get("nc", len(slugs))) != len(slugs):
+        raise ValueError(f"Dataset nc does not match class names: {spec}")
+    return slugs
+
+
+class DefectCrops(Dataset):
+    def __init__(self, rows, training=False):
+        self.rows = rows
+        self.training = training
+        self.transform = transforms.Compose([
+            transforms.Resize((CLS_SIZE, CLS_SIZE)),
+            transforms.RandomHorizontalFlip() if training else transforms.Lambda(lambda x: x),
+            transforms.RandomVerticalFlip() if training else transforms.Lambda(lambda x: x),
+            transforms.RandomApply([transforms.ColorJitter(brightness=0.18, contrast=0.18,
+                                                            saturation=0.12, hue=0.025)], p=0.8) if training else transforms.Lambda(lambda x: x),
+            transforms.RandomAffine(degrees=18, translate=(0.06, 0.06), scale=(0.9, 1.12)) if training else transforms.Lambda(lambda x: x),
+            transforms.ToTensor(), transforms.Normalize(MEAN, STD),
+        ])
+
+    def __len__(self):
+        return len(self.rows)
+
+    def __getitem__(self, idx):
+        r = self.rows[idx]
+        image = Image.open(r["image"]).convert("RGB")
+        xc, yc, bw, bh = r["box"]
+        # The labels mark the defect region. Include enough of the washer
+        # around it to preserve context while keeping the defect prominent.
+        side = max(24, int(round(max(bw, bh) * 4.0)))
+        x0, y0 = round(xc - side / 2), round(yc - side / 2)
+        x1, y1 = x0 + side, y0 + side
+        pad = (max(0, -x0), max(0, -y0), max(0, x1 - image.width), max(0, y1 - image.height))
+        if any(pad):
+            image = ImageOps.expand(image, border=pad, fill=None)
+            x0 += pad[0]; x1 += pad[0]; y0 += pad[1]; y1 += pad[1]
+        crop = image.crop((x0, y0, x1, y1))
+        if self.training and random.random() < 0.25:
+            crop = ImageEnhance.Color(crop).enhance(random.uniform(0.75, 1.25))
+        return self.transform(crop), r["class_id"]
 
 
 @torch.no_grad()
-def features(trunk, X, bs=32):
-    trunk.eval(); out = []
-    for i in range(0, len(X), bs):
-        out.append(trunk((X[i:i + bs] - MEAN) / STD).half())
-    return torch.cat(out)
-
-
-def macro_f1(y, p, ncls):
-    present = sorted(set(y.tolist()))
-    return f1_score(y, p, labels=present, average="macro", zero_division=0)
+def predict(model, loader, device):
+    model.eval()
+    losses, ys, ps = [], [], []
+    loss_fn = nn.CrossEntropyLoss()
+    for x, y in loader:
+        x, y = x.to(device), y.to(device)
+        logits = model(x)
+        losses.append(loss_fn(logits, y).item() * len(y))
+        ys.extend(y.cpu().numpy().tolist())
+        ps.extend(torch.softmax(logits, 1).cpu().numpy())
+    probs = np.asarray(ps, dtype=np.float32)
+    yp = probs.argmax(1)
+    return sum(losses) / max(1, len(ys)), np.asarray(ys), probs, float(accuracy_score(ys, yp)), float(f1_score(ys, yp, labels=sorted(set(ys)), average="macro", zero_division=0))
 
 
 class Export(nn.Module):
-    def __init__(self, m): super().__init__(); self.m = m
-    def forward(self, x): return F.softmax(self.m((x - MEAN) / STD), dim=1)
+    def __init__(self, model):
+        super().__init__()
+        self.model = model
+        self.register_buffer("mean", torch.tensor(MEAN).view(1, 3, 1, 1))
+        self.register_buffer("std", torch.tensor(STD).view(1, 3, 1, 1))
+
+    def forward(self, x):
+        x = (x / 255.0 - self.mean) / self.std
+        return torch.softmax(self.model(x), dim=1)
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--models", nargs="+", default=["mobilenet", "efficientnet", "resnet50"])
-    ap.add_argument("--epochs", type=int, default=12)
-    ap.add_argument("--batch", type=int, default=32)
-    ap.add_argument("--lr", type=float, default=5e-4)
-    ap.add_argument("--max-seconds", type=float, default=1e9, help="stop training gracefully after this many seconds")
-    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--models", nargs="+", default=["mobilenet", "resnet50", "efficientnet"])
+    ap.add_argument("--epochs", type=int, default=50)
+    ap.add_argument("--batch", type=int, default=16)
+    ap.add_argument("--patience", type=int, default=10)
+    ap.add_argument("--device", default="0", help="GPU index such as 0, or cpu")
+    ap.add_argument("--seed", type=int, default=42)
     a = ap.parse_args()
-    torch.manual_seed(a.seed); np.random.seed(a.seed)
-    df = pd.read_csv(DATA_DIR / "crops.csv")
-    classes = sorted(df.class_name.unique()); idx = {c: i for i, c in enumerate(classes)}
-    df["y"] = df.class_name.map(idx)
-    (MODELS_DIR / "class_names.json").write_text(json.dumps(classes, indent=2)); REPORTS_DIR.mkdir(exist_ok=True)
-    tr, va, te = (df[df.split == s] for s in ("train", "val", "test"))
-    cw = torch.tensor(compute_class_weight("balanced", classes=np.arange(len(classes)), y=tr.y.values), dtype=torch.float32)
-    print("classes:", classes, "| train/val/test:", len(tr), len(va), len(te))
+
+    random.seed(a.seed); np.random.seed(a.seed); torch.manual_seed(a.seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(a.seed)
+    device = torch.device(f"cuda:{a.device}" if a.device != "cpu" and torch.cuda.is_available() else "cpu")
+    global SLUGS
+    training_yaml = prepare_defect_data()
+    data_root = training_yaml.parent
+    SLUGS = class_slugs(training_yaml)
+    train_rows, val_rows, test_rows = (records_for(s, data_root) for s in ("train", "valid", "test"))
+    classes = SLUGS
+    MODELS_DIR.mkdir(exist_ok=True); REPORTS_DIR.mkdir(exist_ok=True)
+    (MODELS_DIR / "class_names.json").write_text(json.dumps(classes, indent=2), encoding="utf-8")
+    print("Device:", device, "| classes:", classes, flush=True)
+    print("Boxes:", {s: dict(Counter(r["class_id"] for r in rows)) for s, rows in
+                       (("train", train_rows), ("valid", val_rows), ("test", test_rows))}, flush=True)
+    print((data_root / "sampling.txt").read_text(encoding="utf-8").strip(), flush=True)
+    train_ds, val_ds, test_ds = DefectCrops(train_rows, True), DefectCrops(val_rows), DefectCrops(test_rows)
+    counts = Counter(r["class_id"] for r in train_rows)
+    weights = [1.0 / counts[r["class_id"]] for r in train_rows]
+    sampler = WeightedRandomSampler(weights, num_samples=len(train_rows), replacement=True)
+    train_loader = DataLoader(train_ds, batch_size=a.batch, sampler=sampler, num_workers=0, pin_memory=device.type == "cuda")
+    val_loader = DataLoader(val_ds, batch_size=a.batch, shuffle=False, num_workers=0, pin_memory=device.type == "cuda")
+    test_loader = DataLoader(test_ds, batch_size=a.batch, shuffle=False, num_workers=0, pin_memory=device.type == "cuda")
 
     for name in a.models:
-        t_all = time.time()
-        m = build(name, len(classes)); trunk, top = split(m, name)
-        m.eval(); trunk.eval(); top.eval()
-        with torch.no_grad():
-            x = torch.rand(2, 3, CLS_SIZE, CLS_SIZE) * 255
-            assert torch.allclose(top(trunk((x - MEAN) / STD)), m((x - MEAN) / STD), atol=1e-4), "split mismatch"
-        flips = ["n", "h"] if name == "resnet50" else ["n", "h", "v", "hv"]
-        cf = {s: CACHE / f"{name}_{s}.pt" for s in ("train", "val", "test")}
-        if not all(p.exists() for p in cf.values()):
-            t = time.time()
-            for s, d, fl in (("train", tr, flips), ("val", va, ["n"]), ("test", te, ["n"])):
-                X, Y = load_split(d, fl); torch.save((features(trunk, X), Y), cf[s]); print(f"  cached {s} features {tuple(X.shape)} ({time.time() - t:.0f}s)")
-        (Ftr, Ytr), (Fva, Yva), (Fte, Yte) = (torch.load(cf[s]) for s in ("train", "val", "test"))
+        if name not in TIMM_NAMES:
+            raise ValueError(f"Unknown model {name}")
+        started = time.time()
+        print(f"\nLoading fresh {name} classifier initialized from ImageNet weights ...", flush=True)
+        model = timm.create_model(TIMM_NAMES[name], pretrained=True, num_classes=len(classes)).to(device)
+        optimizer = torch.optim.AdamW(model.parameters(), lr=MODEL_LRS[name], weight_decay=1e-4)
+        scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=a.epochs, eta_min=MODEL_LRS[name] / 100)
+        criterion = nn.CrossEntropyLoss(label_smoothing=0.03)
+        scaler = torch.amp.GradScaler("cuda", enabled=device.type == "cuda")
+        best_f1, best_loss, best_state, stale = -1.0, float("inf"), None, 0
+        history = []
+        for epoch in range(1, a.epochs + 1):
+            model.train(); total, total_n = 0.0, 0
+            for x, y in train_loader:
+                x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
+                optimizer.zero_grad(set_to_none=True)
+                with torch.autocast(device_type=device.type, dtype=torch.float16, enabled=device.type == "cuda"):
+                    logits = model(x); loss = criterion(logits, y)
+                scaler.scale(loss).backward(); scaler.step(optimizer); scaler.update()
+                total += float(loss.item()) * len(y); total_n += len(y)
+            scheduler.step()
+            val_loss, vy, vp, val_acc, val_f1 = predict(model, val_loader, device)
+            history.append({"epoch": epoch, "train_loss": total / max(1, total_n), "val_loss": val_loss,
+                            "val_accuracy": val_acc, "val_macro_f1_present_classes": val_f1,
+                            "learning_rate": scheduler.get_last_lr()[0]})
+            print(f"[{name}] {epoch:02d}/{a.epochs} train_loss={total/max(1,total_n):.4f} "
+                  f"val_loss={val_loss:.4f} val_acc={val_acc:.3f} val_macro_f1={val_f1:.3f}", flush=True)
+            if val_f1 > best_f1 + 1e-5 or (abs(val_f1 - best_f1) <= 1e-5 and val_loss < best_loss):
+                best_f1, best_loss, stale = val_f1, val_loss, 0
+                best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
+            else:
+                stale += 1
+            if stale >= a.patience:
+                print(f"[{name}] early stopping after {epoch} epochs", flush=True)
+                break
+        if best_state is None:
+            raise RuntimeError(f"No checkpoint selected for {name}")
+        model.load_state_dict(best_state); model.eval()
+        torch.save(model.state_dict(), MODELS_DIR / f"{name}_state.pt")
+        pd.DataFrame(history).to_csv(REPORTS_DIR / f"history_{name}.csv", index=False)
 
-        params = [{"params": [p for mod in top[:-1] for p in mod.parameters()], "lr": a.lr},
-                  {"params": top[-1].parameters(), "lr": a.lr * 4}]
-        opt = torch.optim.AdamW(params, weight_decay=1e-2)
-        sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=[a.lr, a.lr * 4], epochs=a.epochs, steps_per_epoch=int(np.ceil(len(Ftr) / a.batch)))
-        best, best_state, hist = (-1, 1e9), None, []
-        for ep in range(a.epochs):
-            top.train()
-            for mod in top.modules():
-                if isinstance(mod, nn.modules.batchnorm._BatchNorm): mod.eval()      # keep ImageNet BN statistics
-            perm = torch.randperm(len(Ftr)); tl = 0
-            for i in range(0, len(perm), a.batch):
-                b = perm[i:i + a.batch]
-                loss = F.cross_entropy(top(Ftr[b].float()), Ytr[b], weight=cw, label_smoothing=0.05)
-                opt.zero_grad(); loss.backward(); opt.step(); sched.step(); tl += loss.item() * len(b)
-            top.eval()
-            with torch.no_grad():
-                lo = top(Fva.float()); vl = F.cross_entropy(lo, Yva).item(); vp = lo.argmax(1)
-            f1 = macro_f1(Yva.numpy(), vp.numpy(), len(classes)); acc = (vp == Yva).float().mean().item()
-            hist.append(dict(epoch=ep + 1, train_loss=tl / len(Ftr), val_loss=vl, val_acc=acc, val_macro_f1=f1))
-            print(f"  [{name}] ep {ep + 1:2d}/{a.epochs} train_loss {tl / len(Ftr):.3f} val_loss {vl:.3f} val_acc {acc:.3f} val_f1 {f1:.3f}", flush=True)
-            if (f1, -vl) > (best[0], -best[1]): best, best_state = (f1, vl), {k: v.clone() for k, v in top.state_dict().items()}
-            if time.time() - t_all > a.max_seconds: print("  time limit reached, stopping early"); break
-        top.load_state_dict(best_state); top.eval()
-        pd.DataFrame(hist).to_csv(REPORTS_DIR / f"history_{name}.csv", index=False)
-        with torch.no_grad():
-            for s, Fx, Y in (("val", Fva, Yva), ("test", Fte, Yte)):
-                np.save(REPORTS_DIR / f"probs_{name}_{s}.npy", F.softmax(top(Fx.float()), 1).numpy())
-        np.save(REPORTS_DIR / "y_val.npy", Yva.numpy()); np.save(REPORTS_DIR / "y_test.npy", Yte.numpy())
-        # ---- export (normalisation + softmax inside the graph)
-        wrap = Export(m).eval(); dummy = torch.rand(1, 3, CLS_SIZE, CLS_SIZE) * 255
-        torch.onnx.export(wrap, dummy, str(MODELS_DIR / f"{name}.onnx"), input_names=["image"], output_names=["probs"],
+        for split, loader in (("val", val_loader), ("test", test_loader)):
+            loss, y, p, acc, f1 = predict(model, loader, device)
+            np.save(REPORTS_DIR / f"y_{split}.npy", y)
+            np.save(REPORTS_DIR / f"probs_{name}_{split}.npy", p)
+            print(f"[{name}] {split}: loss={loss:.4f} accuracy={acc:.3f} macro_f1={f1:.3f}", flush=True)
+
+        wrapper = Export(model.cpu()).eval()
+        dummy = torch.rand(1, 3, CLS_SIZE, CLS_SIZE) * 255
+        torch.onnx.export(wrapper, dummy, str(MODELS_DIR / f"{name}.onnx"),
+                          input_names=["image"], output_names=["probs"],
                           opset_version=17, dynamo=False)
-        torch.save(m.state_dict(), MODELS_DIR / f"{name}_state.pt")
         import onnxruntime as ort
-        o = ort.InferenceSession(str(MODELS_DIR / f"{name}.onnx"), providers=["CPUExecutionProvider"]).run(None, {"image": dummy.numpy()})[0]
-        print(f"  [{name}] ONNX parity max|diff| = {np.abs(o - wrap(dummy).detach().numpy()).max():.2e}  | total {time.time() - t_all:.0f}s")
+        session = ort.InferenceSession(str(MODELS_DIR / f"{name}.onnx"), providers=["CPUExecutionProvider"])
+        actual = session.run(None, {"image": dummy.numpy()})[0]
+        expected = wrapper(dummy).detach().numpy()
+        print(f"[{name}] ONNX max parity error={np.abs(actual - expected).max():.3e} "
+              f"training_time={time.time()-started:.0f}s", flush=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Generated/prepared datasets and training caches
+/data/defect_yolo/
+/data/cache/
+/data/crops/
+*.cache
+
+# Training runs, downloaded initial weights, and generated classifier states
+/models/runs/
+/models/pretrained/
+/models/*_state.pt
+/yolov8n.pt
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,119 +1,151 @@
 ==== MobileNetV2 | val ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       1.00      1.00      1.00        19
-   damagedent       0.00      0.00      0.00        19
-         dent       1.00      1.00      1.00        19
-         dull       0.00      0.00      0.00        19
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00        19
-non_defective       0.62      0.98      0.76        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      1.00      1.00        21
+dull_cutout_defect       1.00      0.91      0.95        11
+       dull_defect       1.00      1.00      1.00         5
+     non_defective       0.99      1.00      0.99        68
 
-     accuracy                           0.66       171
-    macro avg       0.52      0.57      0.54       171
- weighted avg       0.54      0.66      0.59       171
+          accuracy                           0.99       105
+         macro avg       0.80      0.78      0.79       105
+      weighted avg       0.99      0.99      0.99       105
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 21  0  0  0]
+ [ 0  0 10  0  1]
+ [ 0  0  0  5  0]
+ [ 0  0  0  0 68]]
 
 ==== ResNet50 | val ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       1.00      0.95      0.97        19
-   damagedent       0.00      0.00      0.00        19
-         dent       1.00      1.00      1.00        19
-         dull       0.00      0.00      0.00        19
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00        19
-non_defective       0.58      1.00      0.73        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      0.95      0.98        21
+dull_cutout_defect       1.00      0.91      0.95        11
+       dull_defect       1.00      1.00      1.00         5
+     non_defective       0.99      1.00      0.99        68
 
-     accuracy                           0.66       171
-    macro avg       0.51      0.56      0.53       171
- weighted avg       0.53      0.66      0.57       171
+          accuracy                           0.98       105
+         macro avg       0.80      0.77      0.78       105
+      weighted avg       0.99      0.98      0.99       105
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 1 20  0  0  0]
+ [ 0  0 10  0  1]
+ [ 0  0  0  5  0]
+ [ 0  0  0  0 68]]
 
 ==== EfficientNetB0 | val ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       1.00      1.00      1.00        19
-   damagedent       0.00      0.00      0.00        19
-         dent       1.00      1.00      1.00        19
-         dull       0.00      0.00      0.00        19
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00        19
-non_defective       0.50      1.00      0.67        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      1.00      1.00        21
+dull_cutout_defect       1.00      1.00      1.00        11
+       dull_defect       1.00      1.00      1.00         5
+     non_defective       1.00      1.00      1.00        68
 
-     accuracy                           0.67       171
-    macro avg       0.50      0.57      0.52       171
- weighted avg       0.50      0.67      0.56       171
+          accuracy                           1.00       105
+         macro avg       0.80      0.80      0.80       105
+      weighted avg       1.00      1.00      1.00       105
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 21  0  0  0]
+ [ 0  0 11  0  0]
+ [ 0  0  0  5  0]
+ [ 0  0  0  0 68]]
 
 ==== Ensemble | val ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       1.00      1.00      1.00        19
-   damagedent       0.00      0.00      0.00        19
-         dent       1.00      1.00      1.00        19
-         dull       0.00      0.00      0.00        19
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00        19
-non_defective       0.56      1.00      0.72        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      1.00      1.00        21
+dull_cutout_defect       1.00      0.91      0.95        11
+       dull_defect       1.00      1.00      1.00         5
+     non_defective       0.99      1.00      0.99        68
 
-     accuracy                           0.67       171
-    macro avg       0.51      0.57      0.53       171
- weighted avg       0.52      0.67      0.57       171
+          accuracy                           0.99       105
+         macro avg       0.80      0.78      0.79       105
+      weighted avg       0.99      0.99      0.99       105
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 21  0  0  0]
+ [ 0  0 10  0  1]
+ [ 0  0  0  5  0]
+ [ 0  0  0  0 68]]
 
 ==== MobileNetV2 | test ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       0.00      0.00      0.00         0
-   damagedent       0.95      0.95      0.95        19
-         dent       1.00      1.00      1.00        55
-         dull       0.00      0.00      0.00         0
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00         0
-non_defective       0.97      0.68      0.80        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      1.00      1.00        12
+dull_cutout_defect       1.00      1.00      1.00         6
+       dull_defect       1.00      1.00      1.00         2
+     non_defective       1.00      1.00      1.00        34
 
-     accuracy                           0.87       150
-    macro avg       0.56      0.52      0.54       150
- weighted avg       0.98      0.87      0.92       150
+          accuracy                           1.00        54
+         macro avg       0.80      0.80      0.80        54
+      weighted avg       1.00      1.00      1.00        54
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 12  0  0  0]
+ [ 0  0  6  0  0]
+ [ 0  0  0  2  0]
+ [ 0  0  0  0 34]]
 
 ==== ResNet50 | test ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       0.00      0.00      0.00         0
-   damagedent       0.60      0.63      0.62        19
-         dent       1.00      1.00      1.00        55
-         dull       0.00      0.00      0.00         0
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00         0
-non_defective       0.88      0.86      0.87        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      1.00      1.00        12
+dull_cutout_defect       1.00      1.00      1.00         6
+       dull_defect       1.00      1.00      1.00         2
+     non_defective       1.00      1.00      1.00        34
 
-     accuracy                           0.90       150
-    macro avg       0.50      0.50      0.50       150
- weighted avg       0.90      0.90      0.90       150
+          accuracy                           1.00        54
+         macro avg       0.80      0.80      0.80        54
+      weighted avg       1.00      1.00      1.00        54
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 12  0  0  0]
+ [ 0  0  6  0  0]
+ [ 0  0  0  2  0]
+ [ 0  0  0  0 34]]
 
 ==== EfficientNetB0 | test ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       0.00      0.00      0.00         0
-   damagedent       0.86      0.32      0.46        19
-         dent       1.00      1.00      1.00        55
-         dull       0.00      0.00      0.00         0
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00         0
-non_defective       0.79      0.88      0.83        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       0.92      1.00      0.96        12
+dull_cutout_defect       1.00      1.00      1.00         6
+       dull_defect       1.00      1.00      1.00         2
+     non_defective       1.00      0.97      0.99        34
 
-     accuracy                           0.87       150
-    macro avg       0.52      0.46      0.47       150
- weighted avg       0.90      0.87      0.87       150
+          accuracy                           0.98        54
+         macro avg       0.78      0.79      0.79        54
+      weighted avg       0.98      0.98      0.98        54
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 12  0  0  0]
+ [ 0  0  6  0  0]
+ [ 0  0  0  2  0]
+ [ 0  1  0  0 33]]
 
 ==== Ensemble | test ====
-               precision    recall  f1-score   support
+                    precision    recall  f1-score   support
 
-       cutout       0.00      0.00      0.00         0
-   damagedent       0.93      0.74      0.82        19
-         dent       1.00      1.00      1.00        55
-         dull       0.00      0.00      0.00         0
-  dull_cutout       1.00      1.00      1.00        19
- gas_cutbulge       0.00      0.00      0.00         0
-non_defective       0.91      0.84      0.87        57
+     cutout_defect       0.00      0.00      0.00         0
+       dent_defect       1.00      1.00      1.00        12
+dull_cutout_defect       1.00      1.00      1.00         6
+       dull_defect       1.00      1.00      1.00         2
+     non_defective       1.00      1.00      1.00        34
 
-     accuracy                           0.91       150
-    macro avg       0.55      0.51      0.53       150
- weighted avg       0.96      0.91      0.93       150
+          accuracy                           1.00        54
+         macro avg       0.80      0.80      0.80        54
+      weighted avg       1.00      1.00      1.00        54
+Confusion matrix (true rows, predicted columns):
+[[ 0  0  0  0  0]
+ [ 0 12  0  0  0]
+ [ 0  0  6  0  0]
+ [ 0  0  0  2  0]
+ [ 0  0  0  0 34]]

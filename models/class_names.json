@@ -1,9 +1,7 @@
 [
-  "cutout",
-  "damagedent",
-  "dent",
-  "dull",
-  "dull_cutout",
-  "gas_cutbulge",
+  "cutout_defect",
+  "dent_defect",
+  "dull_cutout_defect",
+  "dull_defect",
   "non_defective"
 ]
